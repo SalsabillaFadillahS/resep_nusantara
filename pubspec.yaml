@@ -1,0 +1,33 @@
+name: resep_nusantara
+description: "Resep Nusantara - UAS Mobile Programming"
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # === Tambahan UAS ===
+  http: ^1.2.2                          # ambil data resep, cuaca, dan nama lokasi dari API
+  shared_preferences: ^2.3.2            # simpan favorit, cache, jadwal, daftar belanja
+  geolocator: ^14.0.0                   # lokasi GPS
+  flutter_local_notifications: ^22.3.3  # notifikasi langsung & terjadwal
+  timezone: '>=0.10.0 <0.12.0'          # zona waktu untuk notifikasi terjadwal
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/resep.json

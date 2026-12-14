@@ -1,0 +1,3807 @@
+{
+  "versi": 4,
+  "diperbarui": "2026-12-10",
+  "jumlah": 92,
+  "resep": [
+    {
+      "id": 1,
+      "nama": "Nasi Goreng Kampung",
+      "kategori": "Makanan Utama",
+      "asal": "Jawa",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Nasi goreng sederhana berbumbu bawang, cabai, dan kecap manis. Cocok untuk sarapan atau makan malam yang cepat.",
+      "durasi_menit": 20,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": true,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "3 piring nasi putih dingin",
+        "4 siung bawang merah",
+        "2 siung bawang putih",
+        "3 buah cabai rawit",
+        "2 butir telur",
+        "2 sdm kecap manis",
+        "Garam dan minyak goreng secukupnya"
+      ],
+      "langkah": [
+        "Haluskan bawang merah, bawang putih, dan cabai rawit.",
+        "Tumis bumbu halus dengan sedikit minyak hingga harum.",
+        "Masukkan telur, orak-arik hingga setengah matang.",
+        "Tambahkan nasi, kecap manis, dan garam, lalu aduk rata.",
+        "Masak hingga nasi panas merata, lalu angkat dan sajikan."
+      ],
+      "harga": [
+        6000,
+        3000,
+        2000,
+        1000,
+        5000,
+        2000,
+        3000
+      ],
+      "wiki": "Nasi goreng",
+      "kota_asal": "Solo",
+      "lat": -7.5755,
+      "lon": 110.8243
+    },
+    {
+      "id": 2,
+      "nama": "Rendang Daging Sapi",
+      "kategori": "Makanan Utama",
+      "asal": "Minangkabau",
+      "provinsi": "Sumatera Barat",
+      "deskripsi": "Daging sapi yang dimasak lama dengan santan dan rempah hingga bumbunya meresap dan mengering.",
+      "durasi_menit": 180,
+      "porsi": 6,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "sejuk"
+      ],
+      "bahan": [
+        "1 kg daging sapi, potong kotak",
+        "1 liter santan kental",
+        "2 lembar daun kunyit",
+        "3 batang serai, memarkan",
+        "5 lembar daun jeruk",
+        "Bumbu halus: bawang merah, bawang putih, cabai merah, jahe, lengkuas, kunyit",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Campurkan daging, bumbu halus, dan santan dalam wajan besar.",
+        "Tambahkan serai, daun jeruk, dan daun kunyit.",
+        "Masak dengan api sedang sambil sesekali diaduk.",
+        "Kecilkan api setelah santan menyusut, lalu terus aduk agar tidak gosong.",
+        "Masak hingga bumbu kering dan berwarna cokelat gelap, sekitar 3 jam."
+      ],
+      "harga": [
+        140000,
+        25000,
+        2000,
+        2000,
+        2000,
+        15000,
+        1000
+      ],
+      "wiki": "Rendang",
+      "kota_asal": "Bukittinggi",
+      "lat": -0.3056,
+      "lon": 100.3692
+    },
+    {
+      "id": 3,
+      "nama": "Soto Ayam Lamongan",
+      "kategori": "Sup & Soto",
+      "asal": "Jawa Timur",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Soto berkuah kuning bening dengan suwiran ayam, telur, dan taburan koya yang gurih.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "1 ekor ayam, potong menjadi beberapa bagian",
+        "2 liter air",
+        "2 batang serai, memarkan",
+        "3 lembar daun jeruk",
+        "Bumbu halus: bawang merah, bawang putih, kunyit, jahe, kemiri",
+        "Telur rebus, soun, dan kol sebagai pelengkap",
+        "Koya dari kerupuk udang dan bawang putih goreng"
+      ],
+      "langkah": [
+        "Rebus ayam dengan air hingga empuk, lalu angkat dan suwir dagingnya.",
+        "Tumis bumbu halus bersama serai dan daun jeruk hingga harum.",
+        "Masukkan tumisan ke dalam kaldu ayam, masak 15 menit.",
+        "Tata soun, kol, suwiran ayam, dan telur dalam mangkuk.",
+        "Siram dengan kuah panas dan taburi koya."
+      ],
+      "harga": [
+        45000,
+        0,
+        2000,
+        2000,
+        10000,
+        15000,
+        8000
+      ],
+      "wiki": "Soto Lamongan",
+      "kota_asal": "Lamongan",
+      "lat": -7.1167,
+      "lon": 112.4167
+    },
+    {
+      "id": 4,
+      "nama": "Rawon Surabaya",
+      "kategori": "Sup & Soto",
+      "asal": "Jawa Timur",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Sup daging sapi berkuah hitam dari kluwek dengan aroma rempah yang khas.",
+      "durasi_menit": 120,
+      "porsi": 5,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g daging sapi, potong dadu",
+        "5 buah kluwek, ambil isinya",
+        "2 liter air",
+        "2 batang serai",
+        "Bumbu halus: bawang merah, bawang putih, kemiri, kunyit, ketumbar",
+        "Tauge pendek dan sambal sebagai pelengkap"
+      ],
+      "langkah": [
+        "Rebus daging hingga empuk, sisihkan kaldunya.",
+        "Haluskan kluwek bersama bumbu halus lainnya.",
+        "Tumis bumbu hingga harum bersama serai.",
+        "Masukkan tumisan dan daging ke dalam kaldu, masak 30 menit.",
+        "Sajikan dengan nasi, tauge, dan sambal."
+      ],
+      "harga": [
+        70000,
+        5000,
+        0,
+        2000,
+        8000,
+        6000
+      ],
+      "wiki": "Rawon",
+      "kota_asal": "Surabaya",
+      "lat": -7.2575,
+      "lon": 112.7521
+    },
+    {
+      "id": 5,
+      "nama": "Gado-Gado",
+      "kategori": "Makanan Utama",
+      "asal": "Betawi",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Sayuran rebus dengan lontong dan tahu, disiram saus kacang yang gurih dan sedikit manis.",
+      "durasi_menit": 40,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "Kangkung, tauge, dan kol, rebus sebentar",
+        "Kentang dan telur, rebus",
+        "Tahu dan tempe goreng",
+        "Lontong atau ketupat",
+        "150 g kacang tanah goreng",
+        "2 buah cabai, 1 siung bawang putih, gula merah, dan garam",
+        "Air asam jawa secukupnya"
+      ],
+      "langkah": [
+        "Haluskan kacang tanah bersama cabai, bawang putih, gula merah, dan garam.",
+        "Tambahkan air asam jawa dan air hangat hingga saus kental.",
+        "Tata sayuran, kentang, telur, tahu, tempe, dan lontong di piring.",
+        "Siram dengan saus kacang dan sajikan dengan kerupuk."
+      ],
+      "harga": [
+        10000,
+        10000,
+        8000,
+        8000,
+        6000,
+        6000,
+        2000
+      ],
+      "wiki": "Gado-gado",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 6,
+      "nama": "Pisang Goreng Crispy",
+      "kategori": "Camilan",
+      "asal": "Nusantara",
+      "provinsi": "Nusantara",
+      "deskripsi": "Pisang goreng berbalut adonan tepung yang renyah di luar dan lembut di dalam.",
+      "durasi_menit": 25,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "6 buah pisang kepok yang matang",
+        "150 g tepung terigu",
+        "50 g tepung beras",
+        "2 sdm gula pasir",
+        "1 sdm tepung maizena",
+        "Air es dan minyak goreng secukupnya"
+      ],
+      "langkah": [
+        "Campurkan terigu, tepung beras, maizena, dan gula pasir.",
+        "Tuang air es sedikit demi sedikit sambil diaduk hingga adonan agak kental.",
+        "Celupkan pisang ke dalam adonan hingga terbalut rata.",
+        "Goreng dalam minyak panas hingga keemasan, lalu tiriskan."
+      ],
+      "harga": [
+        12000,
+        3000,
+        1000,
+        1000,
+        1000,
+        5000
+      ],
+      "wiki": "Pisang goreng"
+    },
+    {
+      "id": 7,
+      "nama": "Klepon",
+      "kategori": "Camilan",
+      "asal": "Jawa",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Bola ketan hijau berisi gula merah cair, digulingkan dalam parutan kelapa.",
+      "durasi_menit": 45,
+      "porsi": 6,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "sejuk"
+      ],
+      "bahan": [
+        "200 g tepung ketan",
+        "Air pandan secukupnya",
+        "100 g gula merah, sisir halus",
+        "150 g kelapa parut kukus",
+        "Sejumput garam"
+      ],
+      "langkah": [
+        "Campurkan tepung ketan dengan air pandan hingga adonan bisa dibentuk.",
+        "Ambil sedikit adonan, pipihkan, isi dengan gula merah, lalu bulatkan.",
+        "Rebus bola ketan hingga mengapung, angkat dan tiriskan.",
+        "Gulingkan di atas kelapa parut yang sudah diberi garam."
+      ],
+      "harga": [
+        6000,
+        2000,
+        4000,
+        5000,
+        500
+      ],
+      "wiki": "Klepon",
+      "kota_asal": "Salatiga",
+      "lat": -7.3305,
+      "lon": 110.5084
+    },
+    {
+      "id": 8,
+      "nama": "Es Cendol Dawet",
+      "kategori": "Minuman",
+      "asal": "Jawa Barat",
+      "provinsi": "Jawa Barat",
+      "deskripsi": "Minuman dingin dengan cendol hijau, santan, dan sirup gula merah yang segar.",
+      "durasi_menit": 35,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "panas"
+      ],
+      "bahan": [
+        "Cendol hijau siap pakai atau buatan sendiri",
+        "300 ml santan, rebus bersama sedikit garam",
+        "150 g gula merah",
+        "Daun pandan",
+        "Es batu secukupnya"
+      ],
+      "langkah": [
+        "Rebus gula merah dengan air dan daun pandan hingga menjadi sirup.",
+        "Dinginkan sirup dan santan.",
+        "Masukkan cendol ke dalam gelas, tambahkan es batu.",
+        "Tuang santan dan sirup gula merah, lalu sajikan."
+      ],
+      "harga": [
+        8000,
+        7000,
+        5000,
+        2000,
+        3000
+      ],
+      "wiki": "Es cendol",
+      "kota_asal": "Bandung",
+      "lat": -6.9175,
+      "lon": 107.6191
+    },
+    {
+      "id": 9,
+      "nama": "Wedang Jahe",
+      "kategori": "Minuman",
+      "asal": "Jawa",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Minuman hangat dari jahe dan gula merah yang menghangatkan badan.",
+      "durasi_menit": 15,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "3 ruas jahe, memarkan",
+        "500 ml air",
+        "2 sdm gula merah",
+        "1 batang serai, memarkan",
+        "Sejumput garam"
+      ],
+      "langkah": [
+        "Didihkan air bersama jahe dan serai.",
+        "Masukkan gula merah dan garam, aduk hingga larut.",
+        "Kecilkan api, masak 10 menit hingga wangi.",
+        "Saring dan sajikan selagi hangat."
+      ],
+      "harga": [
+        3000,
+        0,
+        2000,
+        1000,
+        500
+      ],
+      "wiki": "Wedang jahe",
+      "kota_asal": "Magelang",
+      "lat": -7.4797,
+      "lon": 110.2177
+    },
+    {
+      "id": 10,
+      "nama": "Bakwan Sayur",
+      "kategori": "Camilan",
+      "asal": "Nusantara",
+      "provinsi": "Nusantara",
+      "deskripsi": "Gorengan sayur berisi kol, wortel, dan tauge dengan adonan tepung berbumbu.",
+      "durasi_menit": 30,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "100 g kol, iris tipis",
+        "1 buah wortel, serut",
+        "50 g tauge",
+        "150 g tepung terigu",
+        "2 siung bawang putih, haluskan",
+        "1 batang daun bawang, iris",
+        "Garam, merica, dan minyak goreng secukupnya"
+      ],
+      "langkah": [
+        "Campurkan tepung terigu dengan bawang putih, garam, merica, dan air hingga kental.",
+        "Masukkan kol, wortel, tauge, dan daun bawang, aduk rata.",
+        "Ambil satu sendok adonan, lalu goreng dalam minyak panas.",
+        "Angkat setelah kuning keemasan dan tiriskan."
+      ],
+      "harga": [
+        2000,
+        1500,
+        1500,
+        3000,
+        1000,
+        1000,
+        3000
+      ],
+      "wiki": "Bakwan"
+    },
+    {
+      "id": 11,
+      "nama": "Bakso Malang",
+      "kategori": "Sup & Soto",
+      "asal": "Malang",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Bakso daging sapi dengan kuah kaldu bening, disajikan bersama tahu, siomay, dan pangsit goreng khas Malang.",
+      "durasi_menit": 90,
+      "porsi": 5,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g daging sapi giling",
+        "100 g tepung tapioka",
+        "1 putih telur",
+        "4 siung bawang putih, goreng lalu haluskan",
+        "1 liter kaldu tulang sapi",
+        "5 buah tahu putih",
+        "10 lembar kulit pangsit",
+        "Garam, merica, dan daun bawang secukupnya"
+      ],
+      "langkah": [
+        "Campur daging giling, tapioka, putih telur, bawang putih, garam, dan merica hingga kalis.",
+        "Bentuk adonan menjadi bola, lalu rebus dalam air mendidih hingga mengapung.",
+        "Isi tahu dan kulit pangsit dengan sisa adonan; kukus tahu dan goreng pangsit.",
+        "Didihkan kaldu, beri garam, merica, dan bawang putih goreng.",
+        "Tata bakso, tahu, dan pangsit di mangkuk, siram kuah panas, taburi daun bawang."
+      ],
+      "harga": [
+        65000,
+        3000,
+        2500,
+        3000,
+        10000,
+        5000,
+        5000,
+        3000
+      ],
+      "wiki": "Bakso malang",
+      "kota_asal": "Malang",
+      "lat": -7.9666,
+      "lon": 112.6326
+    },
+    {
+      "id": 12,
+      "nama": "Gudeg Jogja",
+      "kategori": "Makanan Utama",
+      "asal": "Yogyakarta",
+      "provinsi": "DI Yogyakarta",
+      "deskripsi": "Nangka muda yang dimasak lama dengan santan, gula jawa, dan daun jati hingga manis legit dan berwarna cokelat kemerahan.",
+      "durasi_menit": 240,
+      "porsi": 6,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "sejuk"
+      ],
+      "bahan": [
+        "1 kg nangka muda, potong-potong",
+        "1 liter santan",
+        "150 g gula jawa, sisir",
+        "6 butir telur rebus, kupas",
+        "5 lembar daun salam",
+        "3 cm lengkuas, memarkan",
+        "Bumbu halus: bawang merah, bawang putih, kemiri, ketumbar",
+        "Beberapa lembar daun jati (opsional, untuk warna)"
+      ],
+      "langkah": [
+        "Rebus nangka muda sebentar, lalu tiriskan.",
+        "Alasi panci dengan daun jati dan daun salam, masukkan nangka dan telur.",
+        "Tambahkan bumbu halus, lengkuas, gula jawa, dan santan.",
+        "Masak dengan api kecil selama 3 sampai 4 jam sambil sesekali diaduk hingga santan menyusut.",
+        "Sajikan dengan nasi hangat, krecek, dan ayam opor."
+      ],
+      "harga": [
+        20000,
+        20000,
+        5000,
+        15000,
+        2000,
+        1000,
+        6000,
+        2000
+      ],
+      "wiki": "Gudeg",
+      "kota_asal": "Yogyakarta",
+      "lat": -7.7956,
+      "lon": 110.3695
+    },
+    {
+      "id": 13,
+      "nama": "Pempek Kapal Selam",
+      "kategori": "Camilan",
+      "asal": "Palembang",
+      "provinsi": "Sumatera Selatan",
+      "deskripsi": "Pempek ikan berisi telur, digoreng lalu disajikan dengan kuah cuko asam manis pedas.",
+      "durasi_menit": 75,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g daging ikan tenggiri giling",
+        "250 g tepung sagu",
+        "200 ml air es",
+        "4 butir telur ayam",
+        "Garam secukupnya",
+        "Cuko: 200 g gula merah, 3 siung bawang putih, 5 cabai rawit, 2 sdm air asam jawa, 400 ml air"
+      ],
+      "langkah": [
+        "Uleni ikan giling, air es, dan garam, lalu masukkan sagu sedikit demi sedikit hingga bisa dibentuk.",
+        "Bentuk adonan seperti mangkuk, isi dengan telur kocok, lalu rapatkan.",
+        "Rebus hingga mengapung, angkat dan tiriskan.",
+        "Rebus semua bahan cuko hingga mengental, lalu saring.",
+        "Goreng pempek hingga kuning keemasan, potong, dan siram dengan cuko."
+      ],
+      "harga": [
+        55000,
+        6000,
+        0,
+        10000,
+        1000,
+        12000
+      ],
+      "wiki": "Pempek",
+      "kota_asal": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754
+    },
+    {
+      "id": 14,
+      "nama": "Coto Makassar",
+      "kategori": "Sup & Soto",
+      "asal": "Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "deskripsi": "Sup daging dan jeroan sapi berkuah kental dari kacang tanah sangrai dan rempah, biasanya dimakan bersama ketupat.",
+      "durasi_menit": 150,
+      "porsi": 6,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "500 g daging sapi",
+        "250 g jeroan sapi (opsional)",
+        "2 liter air cucian beras",
+        "100 g kacang tanah, sangrai lalu haluskan",
+        "2 batang serai",
+        "3 lembar daun salam",
+        "Bumbu halus: bawang merah, bawang putih, ketumbar, jintan, merica",
+        "Garam dan daun bawang secukupnya"
+      ],
+      "langkah": [
+        "Rebus daging dan jeroan dalam air cucian beras bersama serai dan daun salam hingga empuk.",
+        "Angkat daging, potong kecil-kecil, lalu masukkan kembali.",
+        "Tumis bumbu halus hingga harum, masukkan ke dalam rebusan.",
+        "Tambahkan kacang tanah halus dan garam, masak hingga kuah mengental.",
+        "Sajikan panas dengan ketupat, bawang goreng, dan perasan jeruk nipis."
+      ],
+      "harga": [
+        70000,
+        25000,
+        0,
+        6000,
+        2000,
+        2000,
+        7000,
+        2000
+      ],
+      "wiki": "Coto makassar",
+      "kota_asal": "Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327
+    },
+    {
+      "id": 15,
+      "nama": "Ayam Betutu",
+      "kategori": "Makanan Utama",
+      "asal": "Bali",
+      "provinsi": "Bali",
+      "deskripsi": "Ayam utuh berbumbu base genep yang dibungkus daun pisang lalu dikukus dan dipanggang hingga bumbunya meresap.",
+      "durasi_menit": 180,
+      "porsi": 4,
+      "tingkat": "Sulit",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung",
+        "Base genep: bawang merah, bawang putih, cabai, kunyit, jahe, lengkuas, kencur, kemiri, terasi",
+        "3 batang serai",
+        "5 lembar daun jeruk",
+        "200 g daun singkong rebus",
+        "Daun pisang untuk membungkus",
+        "Garam dan minyak secukupnya"
+      ],
+      "langkah": [
+        "Tumis base genep, serai, dan daun jeruk hingga matang.",
+        "Campur sebagian bumbu dengan daun singkong, masukkan ke perut ayam.",
+        "Lumuri seluruh ayam dengan sisa bumbu.",
+        "Bungkus ayam dengan daun pisang, kukus selama 2 jam.",
+        "Panggang sebentar hingga kulitnya kecokelatan, lalu sajikan."
+      ],
+      "harga": [
+        65000,
+        15000,
+        2000,
+        2000,
+        4000,
+        3000,
+        3000
+      ],
+      "wiki": "Ayam betutu",
+      "kota_asal": "Gianyar",
+      "lat": -8.544,
+      "lon": 115.3255
+    },
+    {
+      "id": 16,
+      "nama": "Papeda Kuah Kuning",
+      "kategori": "Makanan Utama",
+      "asal": "Papua",
+      "provinsi": "Papua",
+      "deskripsi": "Bubur sagu bening yang kenyal, disantap bersama ikan kuah kuning berbumbu kunyit dan kemangi.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "250 g tepung sagu",
+        "1 liter air mendidih",
+        "500 g ikan tongkol atau kakap",
+        "2 batang serai",
+        "1 ikat kemangi",
+        "2 buah jeruk nipis",
+        "Bumbu halus: bawang merah, bawang putih, kunyit, cabai, kemiri",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Larutkan sagu dengan sedikit air dingin.",
+        "Tuang air mendidih sambil diaduk cepat hingga sagu bening dan kenyal.",
+        "Lumuri ikan dengan jeruk nipis dan garam.",
+        "Tumis bumbu halus dan serai, beri air, lalu masukkan ikan dan masak hingga matang.",
+        "Tambahkan kemangi, lalu sajikan bersama papeda."
+      ],
+      "harga": [
+        6000,
+        0,
+        35000,
+        2000,
+        2000,
+        2000,
+        7000,
+        1000
+      ],
+      "wiki": "Papeda",
+      "kota_asal": "Jayapura",
+      "lat": -2.5337,
+      "lon": 140.7181
+    },
+    {
+      "id": 17,
+      "nama": "Mie Aceh",
+      "kategori": "Makanan Utama",
+      "asal": "Aceh",
+      "provinsi": "Aceh",
+      "deskripsi": "Mie kuning tebal berbumbu kari yang kaya rempah, bisa dibuat goreng atau berkuah, dengan daging atau seafood.",
+      "durasi_menit": 45,
+      "porsi": 3,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "400 g mie kuning basah tebal",
+        "200 g daging sapi atau udang",
+        "100 g kol, iris",
+        "2 buah tomat",
+        "1 batang daun bawang",
+        "Bumbu halus: bawang merah, bawang putih, cabai merah, kunyit, jahe, kapulaga, jintan",
+        "300 ml kaldu",
+        "Kecap manis dan garam secukupnya"
+      ],
+      "langkah": [
+        "Tumis bumbu halus hingga harum dan matang.",
+        "Masukkan daging atau udang, masak hingga berubah warna.",
+        "Tambahkan kaldu, tomat, dan kol.",
+        "Masukkan mie, kecap manis, dan garam, aduk hingga bumbu meresap.",
+        "Taburi daun bawang, sajikan dengan emping dan acar bawang."
+      ],
+      "harga": [
+        12000,
+        35000,
+        2000,
+        3000,
+        1000,
+        10000,
+        5000,
+        3000
+      ],
+      "wiki": "Mi aceh",
+      "kota_asal": "Banda Aceh",
+      "lat": 5.5483,
+      "lon": 95.3238
+    },
+    {
+      "id": 18,
+      "nama": "Soto Banjar",
+      "kategori": "Sup & Soto",
+      "asal": "Banjarmasin",
+      "provinsi": "Kalimantan Selatan",
+      "deskripsi": "Soto ayam berkuah bening harum rempah kayu manis, cengkih, dan pala, disajikan dengan ketupat dan perkedel.",
+      "durasi_menit": 90,
+      "porsi": 6,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung",
+        "2 liter air",
+        "2 batang kayu manis",
+        "4 butir cengkih",
+        "1/2 butir pala, haluskan",
+        "Bumbu halus: bawang merah, bawang putih, merica",
+        "3 butir telur rebus",
+        "Bihun, perkedel kentang, dan ketupat"
+      ],
+      "langkah": [
+        "Rebus ayam hingga matang, angkat lalu suwir dagingnya.",
+        "Tumis bumbu halus dengan kayu manis, cengkih, dan pala.",
+        "Masukkan tumisan ke kaldu ayam, beri garam.",
+        "Didihkan kembali hingga kuah harum.",
+        "Tata ketupat, bihun, ayam suwir, telur, dan perkedel, lalu siram kuah."
+      ],
+      "harga": [
+        65000,
+        0,
+        2000,
+        2000,
+        3000,
+        5000,
+        7500,
+        15000
+      ],
+      "wiki": "Soto Banjar",
+      "kota_asal": "Banjarmasin",
+      "lat": -3.3186,
+      "lon": 114.5944
+    },
+    {
+      "id": 19,
+      "nama": "Es Pisang Ijo",
+      "kategori": "Minuman",
+      "asal": "Makassar",
+      "provinsi": "Sulawesi Selatan",
+      "deskripsi": "Pisang raja berbalut adonan hijau daun pandan, disajikan dengan bubur sumsum, sirup merah, dan es serut.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "panas"
+      ],
+      "bahan": [
+        "4 buah pisang raja, kukus",
+        "150 g tepung beras",
+        "300 ml santan",
+        "100 ml air daun pandan",
+        "2 sdm gula pasir",
+        "Bubur sumsum: 50 g tepung beras, 400 ml santan, garam",
+        "Sirup merah dan es serut"
+      ],
+      "langkah": [
+        "Masak tepung beras, santan, air pandan, dan gula hingga menjadi adonan kalis.",
+        "Pipihkan adonan, bungkuskan pada pisang, lalu kukus 15 menit.",
+        "Masak bahan bubur sumsum hingga mengental.",
+        "Potong pisang ijo, tata di mangkuk bersama bubur sumsum.",
+        "Beri es serut dan sirup merah, lalu sajikan."
+      ],
+      "harga": [
+        12000,
+        3000,
+        7000,
+        2000,
+        1000,
+        8000,
+        10000
+      ],
+      "wiki": "Pisang ijo",
+      "kota_asal": "Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327
+    },
+    {
+      "id": 20,
+      "nama": "Kerak Telor",
+      "kategori": "Camilan",
+      "asal": "Betawi",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Camilan khas Betawi dari beras ketan dan telur bebek yang dimasak di wajan tanpa minyak, ditaburi serundeng.",
+      "durasi_menit": 30,
+      "porsi": 2,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "100 g beras ketan putih, rendam 4 jam",
+        "2 butir telur bebek",
+        "50 g ebi sangrai, haluskan",
+        "100 g kelapa parut sangrai (serundeng)",
+        "Bawang goreng",
+        "Garam, gula, dan merica secukupnya"
+      ],
+      "langkah": [
+        "Panaskan wajan tanpa minyak, masukkan beras ketan dan sedikit air.",
+        "Masak hingga setengah matang, lalu tuang telur bebek dan ratakan.",
+        "Taburi ebi, sebagian serundeng, garam, gula, dan merica.",
+        "Balik wajan menghadap api agar permukaan kering dan kecokelatan.",
+        "Angkat, taburi sisa serundeng dan bawang goreng."
+      ],
+      "harga": [
+        5000,
+        8000,
+        8000,
+        5000,
+        4000,
+        2000
+      ],
+      "wiki": "Kerak telor",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 21,
+      "nama": "Lumpia Semarang",
+      "kategori": "Camilan",
+      "asal": "Semarang",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Kulit lumpia berisi rebung, udang, dan telur, digoreng renyah dan disajikan dengan saus kental bawang putih.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "sejuk"
+      ],
+      "bahan": [
+        "15 lembar kulit lumpia",
+        "250 g rebung, iris tipis dan rebus",
+        "150 g udang kupas, cincang",
+        "2 butir telur",
+        "3 siung bawang putih",
+        "Kecap manis, garam, dan merica",
+        "Saus: tepung kanji, gula merah, bawang putih, air"
+      ],
+      "langkah": [
+        "Tumis bawang putih, masukkan udang hingga berubah warna.",
+        "Tambahkan telur, orak-arik, lalu masukkan rebung dan bumbu.",
+        "Bungkus isian dengan kulit lumpia.",
+        "Goreng hingga kecokelatan dan renyah.",
+        "Masak bahan saus hingga mengental, sajikan bersama lumpia."
+      ],
+      "harga": [
+        10000,
+        8000,
+        25000,
+        5000,
+        2000,
+        4000,
+        5000
+      ],
+      "wiki": "Lumpia Semarang",
+      "kota_asal": "Semarang",
+      "lat": -6.9667,
+      "lon": 110.4167
+    },
+    {
+      "id": 22,
+      "nama": "Bir Pletok",
+      "kategori": "Minuman",
+      "asal": "Betawi",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Minuman rempah hangat tanpa alkohol khas Betawi, berwarna merah dari kayu secang, menghangatkan badan.",
+      "durasi_menit": 30,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "1 liter air",
+        "50 g jahe, bakar lalu memarkan",
+        "2 batang serai",
+        "3 lembar daun pandan",
+        "2 batang kayu manis",
+        "5 butir cengkih",
+        "1 sdm serutan kayu secang",
+        "100 g gula pasir"
+      ],
+      "langkah": [
+        "Rebus air bersama jahe, serai, daun pandan, kayu manis, dan cengkih.",
+        "Masukkan kayu secang hingga air berwarna merah.",
+        "Tambahkan gula, aduk hingga larut.",
+        "Kecilkan api, biarkan 10 menit agar rempah keluar.",
+        "Saring dan sajikan hangat."
+      ],
+      "harga": [
+        0,
+        3000,
+        2000,
+        2000,
+        2000,
+        2000,
+        5000,
+        2000
+      ],
+      "wiki": "Bir pletok",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 23,
+      "nama": "Es Teler",
+      "kategori": "Minuman",
+      "asal": "Jakarta",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Campuran alpukat, kelapa muda, dan nangka dengan kuah santan manis serta es serut. Segar untuk siang yang panas.",
+      "durasi_menit": 15,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": true,
+      "cuaca": [
+        "panas"
+      ],
+      "bahan": [
+        "1 buah alpukat, keruk",
+        "1 buah kelapa muda, keruk",
+        "100 g nangka, potong-potong",
+        "200 ml santan, rebus dengan sedikit garam lalu dinginkan",
+        "100 ml susu kental manis",
+        "Sirup cocopandan",
+        "Es serut"
+      ],
+      "langkah": [
+        "Siapkan gelas atau mangkuk saji.",
+        "Masukkan alpukat, kelapa muda, dan nangka.",
+        "Tambahkan es serut.",
+        "Siram dengan santan, sirup cocopandan, dan susu kental manis.",
+        "Aduk perlahan dan sajikan segera."
+      ],
+      "harga": [
+        15000,
+        15000,
+        10000,
+        5000,
+        6000,
+        12000,
+        5000
+      ],
+      "wiki": "Es teler",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 24,
+      "nama": "Rujak Cingur",
+      "kategori": "Makanan Utama",
+      "asal": "Surabaya",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Rujak sayur dan buah dengan irisan cingur sapi, disiram bumbu petis kacang yang gurih pedas.",
+      "durasi_menit": 40,
+      "porsi": 3,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "panas",
+        "cerah"
+      ],
+      "bahan": [
+        "200 g cingur sapi rebus, iris",
+        "Kangkung dan tauge rebus",
+        "1 buah bengkuang dan 1 buah mangga muda, potong",
+        "Tahu dan tempe goreng",
+        "Bumbu: 3 sdm petis udang, 50 g kacang goreng, cabai rawit, gula merah, pisang klutuk muda, air asam"
+      ],
+      "langkah": [
+        "Ulek kasar cabai, kacang goreng, gula merah, dan pisang klutuk.",
+        "Tambahkan petis dan air asam, ulek hingga tercampur rata.",
+        "Potong sayur, buah, tahu, tempe, dan cingur.",
+        "Masukkan semua bahan ke cobek, aduk dengan bumbu.",
+        "Sajikan dengan lontong dan kerupuk."
+      ],
+      "harga": [
+        40000,
+        6000,
+        15000,
+        8000,
+        15000
+      ],
+      "wiki": "Rujak cingur",
+      "kota_asal": "Surabaya",
+      "lat": -7.2575,
+      "lon": 112.7521
+    },
+    {
+      "id": 25,
+      "nama": "Sate Lilit",
+      "kategori": "Makanan Utama",
+      "asal": "Bali",
+      "provinsi": "Bali",
+      "deskripsi": "Daging ikan cincang berbumbu base genep dan kelapa parut, dililitkan pada batang serai lalu dibakar.",
+      "durasi_menit": 50,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g ikan tenggiri, cincang",
+        "100 g kelapa parut",
+        "Base genep: bawang merah, bawang putih, cabai, kunyit, kencur, jahe, terasi",
+        "3 lembar daun jeruk, iris halus",
+        "1 sdm gula merah",
+        "Batang serai untuk tusuk",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Campur ikan cincang, kelapa parut, bumbu halus, daun jeruk, gula, dan garam.",
+        "Uleni hingga lengket dan mudah dibentuk.",
+        "Lilitkan adonan pada batang serai.",
+        "Bakar di atas bara sambil dibolak-balik hingga matang kecokelatan.",
+        "Sajikan dengan sambal matah."
+      ],
+      "harga": [
+        60000,
+        4000,
+        10000,
+        1000,
+        1000,
+        2000,
+        1000
+      ],
+      "wiki": "Sate lilit",
+      "kota_asal": "Klungkung",
+      "lat": -8.5389,
+      "lon": 115.4045
+    },
+    {
+      "id": 26,
+      "nama": "Wedang Ronde",
+      "kategori": "Minuman",
+      "asal": "Jawa",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Bola-bola ketan berisi kacang dalam kuah jahe hangat yang manis. Pas dinikmati saat malam atau hujan.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "200 g tepung ketan",
+        "150 ml air hangat",
+        "50 g kacang tanah sangrai, tumbuk kasar dengan gula",
+        "Kuah: 1 liter air, 100 g jahe bakar, 150 g gula merah, 2 lembar daun pandan",
+        "Kolang-kaling dan roti tawar (opsional)"
+      ],
+      "langkah": [
+        "Uleni tepung ketan dengan air hangat hingga kalis.",
+        "Ambil sedikit adonan, isi dengan kacang, lalu bulatkan.",
+        "Rebus bola ketan hingga mengapung, angkat.",
+        "Rebus air, jahe, gula merah, dan pandan hingga harum, lalu saring.",
+        "Sajikan ronde dalam kuah jahe hangat."
+      ],
+      "harga": [
+        6000,
+        0,
+        5000,
+        15000,
+        12000
+      ],
+      "wiki": "Wedang ronde",
+      "kota_asal": "Solo",
+      "lat": -7.5755,
+      "lon": 110.8243
+    },
+    {
+      "id": 27,
+      "nama": "Ayam Tangkap",
+      "kategori": "Makanan Utama",
+      "asal": "Aceh",
+      "provinsi": "Aceh",
+      "deskripsi": "Ayam goreng khas Aceh yang disajikan bersama tumpukan daun kari, daun pandan, dan cabai hijau goreng yang renyah dan harum.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "cerah",
+        "sejuk"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung, potong kecil",
+        "2 genggam daun kari (temurui)",
+        "5 lembar daun pandan, potong-potong",
+        "10 buah cabai hijau, belah",
+        "Bumbu halus: bawang merah, bawang putih, kunyit, jahe",
+        "Air asam jawa dan garam secukupnya",
+        "Minyak goreng secukupnya"
+      ],
+      "langkah": [
+        "Lumuri ayam dengan bumbu halus, asam, dan garam, diamkan 30 menit.",
+        "Ungkep ayam dengan sedikit air hingga bumbu meresap dan air habis.",
+        "Goreng ayam hingga kecokelatan.",
+        "Masukkan daun kari, pandan, dan cabai hijau ke minyak, goreng hingga renyah.",
+        "Sajikan ayam tertimbun daun goreng."
+      ],
+      "harga": [
+        60000,
+        5000,
+        2000,
+        4000,
+        8000,
+        2000,
+        6000
+      ],
+      "wiki": "Ayam tangkap",
+      "kota_asal": "Banda Aceh",
+      "lat": 5.5483,
+      "lon": 95.3238
+    },
+    {
+      "id": 28,
+      "nama": "Kuah Pliek U",
+      "kategori": "Sup & Soto",
+      "asal": "Pidie",
+      "provinsi": "Aceh",
+      "deskripsi": "Gulai sayur khas Aceh berbumbu pliek u, yaitu ampas kelapa yang difermentasi, berisi nangka muda, kacang panjang, dan melinjo.",
+      "durasi_menit": 90,
+      "porsi": 6,
+      "tingkat": "Sulit",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "100 g pliek u",
+        "250 g nangka muda, potong dadu",
+        "1 ikat kacang panjang, potong",
+        "100 g daun dan buah melinjo",
+        "500 ml santan",
+        "Bumbu halus: cabai, bawang merah, kunyit, lengkuas, ketumbar",
+        "Daun salam, serai, dan garam"
+      ],
+      "langkah": [
+        "Haluskan pliek u bersama bumbu.",
+        "Rebus santan dengan bumbu, serai, dan daun salam.",
+        "Masukkan nangka muda dan melinjo, masak hingga empuk.",
+        "Tambahkan kacang panjang, beri garam, masak hingga matang."
+      ],
+      "harga": [
+        10000,
+        6000,
+        5000,
+        5000,
+        8000,
+        9000,
+        3000
+      ],
+      "wiki": "Kuah pliek u",
+      "kota_asal": "Sigli",
+      "lat": 5.3829,
+      "lon": 95.9608
+    },
+    {
+      "id": 29,
+      "nama": "Timphan",
+      "kategori": "Camilan",
+      "asal": "Aceh",
+      "provinsi": "Aceh",
+      "deskripsi": "Kue tradisional Aceh dari tepung ketan dan pisang, berisi srikaya atau kelapa, dibungkus daun pisang muda lalu dikukus.",
+      "durasi_menit": 75,
+      "porsi": 10,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "sejuk",
+        "hujan"
+      ],
+      "bahan": [
+        "250 g tepung ketan",
+        "3 buah pisang raja matang, haluskan",
+        "100 ml santan",
+        "Isian: 2 butir telur, 100 g gula, 200 ml santan (srikaya)",
+        "Daun pisang muda untuk membungkus",
+        "Sejumput garam"
+      ],
+      "langkah": [
+        "Masak isian srikaya hingga mengental, dinginkan.",
+        "Uleni tepung ketan, pisang, santan, dan garam hingga kalis.",
+        "Pipihkan adonan di atas daun pisang, beri isian, lalu gulung.",
+        "Kukus selama 20 menit."
+      ],
+      "harga": [
+        6000,
+        6000,
+        3000,
+        12000,
+        4000,
+        500
+      ],
+      "wiki": "Timphan",
+      "kota_asal": "Banda Aceh",
+      "lat": 5.5483,
+      "lon": 95.3238
+    },
+    {
+      "id": 30,
+      "nama": "Kopi Gayo Tubruk",
+      "kategori": "Minuman",
+      "asal": "Gayo",
+      "provinsi": "Aceh",
+      "deskripsi": "Kopi arabika dari dataran tinggi Gayo yang terkenal di dunia, diseduh tubruk sederhana dengan aroma buah dan rempah.",
+      "durasi_menit": 10,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "sejuk",
+        "hujan"
+      ],
+      "bahan": [
+        "3 sdm bubuk kopi arabika Gayo",
+        "300 ml air panas (sekitar 92 °C)",
+        "Gula aren secukupnya (opsional)"
+      ],
+      "langkah": [
+        "Masukkan bubuk kopi ke gelas.",
+        "Tuang air panas, aduk perlahan.",
+        "Diamkan 4 menit hingga ampas turun.",
+        "Tambahkan gula aren bila suka, lalu sajikan."
+      ],
+      "harga": [
+        10000,
+        0,
+        2000
+      ],
+      "wiki": "Kopi gayo",
+      "kota_asal": "Takengon",
+      "lat": 4.6248,
+      "lon": 96.8414
+    },
+    {
+      "id": 31,
+      "nama": "Martabak Aceh",
+      "kategori": "Camilan",
+      "asal": "Aceh",
+      "provinsi": "Aceh",
+      "deskripsi": "Martabak telur khas Aceh berkulit tipis dengan isian telur bebek, bawang, dan daun bawang, disajikan dengan acar timun.",
+      "durasi_menit": 30,
+      "porsi": 2,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "4 lembar kulit martabak atau kulit lumpia lebar",
+        "3 butir telur bebek",
+        "2 batang daun bawang, iris",
+        "1 buah bawang bombai, cincang",
+        "Acar: timun, bawang merah, cabai rawit, cuka",
+        "Garam, merica, dan minyak goreng"
+      ],
+      "langkah": [
+        "Kocok telur bersama daun bawang, bombai, garam, dan merica.",
+        "Bentangkan kulit di wajan berminyak, tuang isian di tengah.",
+        "Lipat kulit menjadi persegi, goreng hingga kedua sisi kecokelatan.",
+        "Potong-potong dan sajikan dengan acar."
+      ],
+      "harga": [
+        6000,
+        9000,
+        2000,
+        3000,
+        5000,
+        4000
+      ],
+      "wiki": "Martabak aceh",
+      "kota_asal": "Lhokseumawe",
+      "lat": 5.1801,
+      "lon": 97.1507
+    },
+    {
+      "id": 32,
+      "nama": "Mie Caluek",
+      "kategori": "Makanan Utama",
+      "asal": "Pidie",
+      "provinsi": "Aceh",
+      "deskripsi": "Mi kuning khas Pidie yang disiram kuah kental berbumbu kacang dan rempah, ditaburi bawang goreng dan kerupuk.",
+      "durasi_menit": 30,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "300 g mi kuning basah",
+        "100 g kacang tanah goreng, haluskan",
+        "Bumbu halus: cabai merah, bawang merah, bawang putih, kunyit",
+        "300 ml air",
+        "1 sdm tepung beras untuk pengental",
+        "Bawang goreng, kerupuk, dan garam"
+      ],
+      "langkah": [
+        "Tumis bumbu halus hingga harum.",
+        "Masukkan air dan kacang tanah, didihkan.",
+        "Kentalkan dengan larutan tepung beras, beri garam.",
+        "Seduh mi sebentar, siram dengan kuah, taburi bawang goreng."
+      ],
+      "harga": [
+        8000,
+        4000,
+        7000,
+        0,
+        1000,
+        5000
+      ],
+      "wiki": "Mi caluek",
+      "kota_asal": "Sigli",
+      "lat": 5.3829,
+      "lon": 95.9608
+    },
+    {
+      "id": 33,
+      "nama": "Bika Ambon",
+      "kategori": "Camilan",
+      "asal": "Medan",
+      "provinsi": "Sumatera Utara",
+      "deskripsi": "Kue khas Medan bertekstur berongga seperti sarang lebah, harum daun jeruk dan serai, terbuat dari tepung sagu dan santan.",
+      "durasi_menit": 240,
+      "porsi": 12,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "cerah",
+        "sejuk"
+      ],
+      "bahan": [
+        "8 butir kuning telur",
+        "250 g gula pasir",
+        "125 g tepung sagu",
+        "400 ml santan, rebus dengan daun jeruk dan serai",
+        "1 sdt ragi instan",
+        "Pewarna kuning secukupnya"
+      ],
+      "langkah": [
+        "Rebus santan dengan daun jeruk dan serai, dinginkan.",
+        "Campur ragi, sedikit gula, dan tepung, diamkan 15 menit.",
+        "Kocok kuning telur dan gula, masukkan santan dan biang ragi.",
+        "Diamkan adonan 2 jam hingga berbuih.",
+        "Panggang dengan api bawah dulu hingga berongga, lalu api atas."
+      ],
+      "harga": [
+        16000,
+        5000,
+        3000,
+        8000,
+        2000,
+        1000
+      ],
+      "wiki": "Bika Ambon",
+      "kota_asal": "Medan",
+      "lat": 3.5952,
+      "lon": 98.6722
+    },
+    {
+      "id": 34,
+      "nama": "Arsik Ikan Mas",
+      "kategori": "Makanan Utama",
+      "asal": "Batak Toba",
+      "provinsi": "Sumatera Utara",
+      "deskripsi": "Ikan mas bumbu kuning khas Batak dengan andaliman yang memberi rasa getir dan sensasi kebas di lidah.",
+      "durasi_menit": 75,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "1 ekor ikan mas (sekitar 1 kg)",
+        "1 sdm andaliman",
+        "Bumbu halus: kunyit, jahe, lengkuas, bawang merah, kemiri",
+        "5 batang kecombrang (rias) dan serai",
+        "10 buah asam cikala atau asam patikala",
+        "1 ikat kacang panjang",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Bersihkan ikan, lumuri garam.",
+        "Tata kacang panjang dan serai di dasar panci, letakkan ikan di atasnya.",
+        "Siram bumbu halus, andaliman, dan asam bersama sedikit air.",
+        "Masak dengan api kecil hingga kuah menyusut dan meresap."
+      ],
+      "harga": [
+        40000,
+        8000,
+        9000,
+        6000,
+        5000,
+        5000,
+        500
+      ],
+      "wiki": "Arsik",
+      "kota_asal": "Balige",
+      "lat": 2.3333,
+      "lon": 99.0667
+    },
+    {
+      "id": 35,
+      "nama": "Mie Gomak",
+      "kategori": "Makanan Utama",
+      "asal": "Batak Toba",
+      "provinsi": "Sumatera Utara",
+      "deskripsi": "Mi lidi khas Toba yang dulu diambil dengan tangan (digomak), disajikan berkuah santan kari berbumbu andaliman.",
+      "durasi_menit": 40,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "300 g mi lidi",
+        "400 ml santan",
+        "1 sdt andaliman, sangrai dan tumbuk",
+        "Bumbu halus: bawang merah, bawang putih, kunyit, cabai, kemiri",
+        "2 butir telur rebus",
+        "Daun bawang dan garam"
+      ],
+      "langkah": [
+        "Rebus mi lidi hingga empuk, tiriskan.",
+        "Tumis bumbu halus dan andaliman.",
+        "Tuang santan, masak hingga mendidih, beri garam.",
+        "Siram mi dengan kuah, tambahkan telur dan daun bawang."
+      ],
+      "harga": [
+        9000,
+        7000,
+        4000,
+        8000,
+        5000,
+        2000
+      ],
+      "wiki": "Mi gomak",
+      "kota_asal": "Balige",
+      "lat": 2.3333,
+      "lon": 99.0667
+    },
+    {
+      "id": 36,
+      "nama": "Ayam Pop",
+      "kategori": "Makanan Utama",
+      "asal": "Minangkabau",
+      "provinsi": "Sumatera Barat",
+      "deskripsi": "Ayam khas rumah makan Padang yang direbus dengan air kelapa lalu digoreng sebentar sehingga kulitnya tetap pucat dan lembut.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung muda",
+        "1 liter air kelapa",
+        "Bumbu: bawang putih, jahe, garam",
+        "Sambal: cabai merah, tomat, bawang merah",
+        "Daun singkong rebus sebagai pelengkap",
+        "Minyak goreng"
+      ],
+      "langkah": [
+        "Rebus ayam dalam air kelapa dan bumbu hingga empuk.",
+        "Tiriskan dan biarkan dingin.",
+        "Goreng sebentar dalam minyak panas, jangan sampai kecokelatan.",
+        "Sajikan dengan sambal tomat dan daun singkong."
+      ],
+      "harga": [
+        60000,
+        8000,
+        4000,
+        8000,
+        3000,
+        4000
+      ],
+      "wiki": "Ayam pop",
+      "kota_asal": "Padang",
+      "lat": -0.9471,
+      "lon": 100.4172
+    },
+    {
+      "id": 37,
+      "nama": "Sate Padang",
+      "kategori": "Makanan Utama",
+      "asal": "Minangkabau",
+      "provinsi": "Sumatera Barat",
+      "deskripsi": "Sate daging sapi dengan kuah kental kuning kecokelatan yang kaya rempah, disajikan bersama ketupat.",
+      "durasi_menit": 120,
+      "porsi": 4,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g daging sapi dan lidah, rebus lalu potong",
+        "Bumbu halus: cabai, bawang merah, kunyit, jahe, lengkuas, ketumbar, jintan",
+        "3 sdm tepung beras",
+        "1 liter kaldu rebusan daging",
+        "Daun kunyit, serai, daun jeruk",
+        "Ketupat dan bawang goreng"
+      ],
+      "langkah": [
+        "Rebus daging dengan sebagian bumbu, simpan kaldunya.",
+        "Tusuk daging dan bakar sebentar.",
+        "Masak kaldu dengan bumbu dan daun, kentalkan dengan tepung beras.",
+        "Siramkan kuah di atas sate dan ketupat."
+      ],
+      "harga": [
+        70000,
+        12000,
+        2000,
+        0,
+        3000,
+        10000
+      ],
+      "wiki": "Sate padang",
+      "kota_asal": "Padang",
+      "lat": -0.9471,
+      "lon": 100.4172
+    },
+    {
+      "id": 38,
+      "nama": "Teh Talua",
+      "kategori": "Minuman",
+      "asal": "Minangkabau",
+      "provinsi": "Sumatera Barat",
+      "deskripsi": "Teh telur khas Minang: kuning telur dikocok dengan gula hingga mengembang lalu disiram teh pekat panas.",
+      "durasi_menit": 10,
+      "porsi": 1,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "sejuk",
+        "hujan"
+      ],
+      "bahan": [
+        "1 butir kuning telur ayam kampung",
+        "2 sdm gula pasir",
+        "200 ml teh tubruk pekat panas",
+        "Sedikit perasan jeruk nipis"
+      ],
+      "langkah": [
+        "Kocok kuning telur dan gula hingga putih dan mengembang.",
+        "Tuang teh panas sambil terus diaduk.",
+        "Tambahkan sedikit jeruk nipis agar tidak amis."
+      ],
+      "harga": [
+        3000,
+        1000,
+        2000,
+        1000
+      ],
+      "wiki": "Teh talua",
+      "kota_asal": "Bukittinggi",
+      "lat": -0.3056,
+      "lon": 100.3692
+    },
+    {
+      "id": 39,
+      "nama": "Asam Pedas Ikan Patin",
+      "kategori": "Sup & Soto",
+      "asal": "Melayu Riau",
+      "provinsi": "Riau",
+      "deskripsi": "Masakan ikan berkuah merah khas Melayu Riau dengan rasa asam dari asam jawa dan pedas dari cabai.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "panas"
+      ],
+      "bahan": [
+        "1 kg ikan patin, potong",
+        "Bumbu halus: cabai merah, bawang merah, bawang putih, kunyit, jahe",
+        "3 sdm air asam jawa",
+        "2 batang serai dan daun kesum",
+        "2 buah tomat dan 5 buah belimbing wuluh",
+        "750 ml air dan garam"
+      ],
+      "langkah": [
+        "Tumis bumbu halus dan serai hingga harum.",
+        "Tuang air dan air asam, didihkan.",
+        "Masukkan ikan, tomat, dan belimbing wuluh.",
+        "Masak hingga ikan matang, beri daun kesum dan garam."
+      ],
+      "harga": [
+        45000,
+        10000,
+        2000,
+        3000,
+        5000,
+        1000
+      ],
+      "wiki": "Asam pedas",
+      "kota_asal": "Pekanbaru",
+      "lat": 0.5071,
+      "lon": 101.4478
+    },
+    {
+      "id": 40,
+      "nama": "Bolu Kemojo",
+      "kategori": "Camilan",
+      "asal": "Melayu Riau",
+      "provinsi": "Riau",
+      "deskripsi": "Kue khas Pekanbaru berbentuk bunga kamboja, berwarna hijau pandan dengan tekstur padat dan legit.",
+      "durasi_menit": 70,
+      "porsi": 10,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "250 g tepung terigu",
+        "5 butir telur",
+        "200 g gula pasir",
+        "400 ml santan kental",
+        "Air perasan 10 lembar daun suji dan pandan",
+        "100 g margarin, lelehkan"
+      ],
+      "langkah": [
+        "Kocok telur dan gula hingga larut.",
+        "Masukkan tepung, santan, air pandan bergantian.",
+        "Tambahkan margarin leleh, aduk rata.",
+        "Panggang dalam cetakan kemojo 45 menit."
+      ],
+      "harga": [
+        4000,
+        10000,
+        4000,
+        8000,
+        3000,
+        5000
+      ],
+      "wiki": "Bolu kemojo",
+      "kota_asal": "Pekanbaru",
+      "lat": 0.5071,
+      "lon": 101.4478
+    },
+    {
+      "id": 41,
+      "nama": "Otak-Otak Ikan",
+      "kategori": "Camilan",
+      "asal": "Melayu Kepri",
+      "provinsi": "Kepulauan Riau",
+      "deskripsi": "Olahan ikan tenggiri berbumbu yang dibungkus daun kelapa atau daun pisang lalu dibakar, khas pesisir Kepulauan Riau.",
+      "durasi_menit": 60,
+      "porsi": 6,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "500 g ikan tenggiri giling",
+        "100 ml santan kental",
+        "Bumbu halus: cabai, bawang merah, kunyit, serai, kemiri",
+        "2 sdm tepung sagu",
+        "Daun kelapa muda atau daun pisang",
+        "Garam dan gula"
+      ],
+      "langkah": [
+        "Campur ikan, santan, bumbu, sagu, garam, dan gula.",
+        "Bungkus adonan tipis-tipis dengan daun.",
+        "Bakar di atas bara hingga harum dan matang."
+      ],
+      "harga": [
+        55000,
+        3000,
+        8000,
+        1000,
+        5000,
+        1000
+      ],
+      "wiki": "Otak-otak",
+      "kota_asal": "Tanjungpinang",
+      "lat": 0.9186,
+      "lon": 104.4554
+    },
+    {
+      "id": 42,
+      "nama": "Gulai Tempoyak Ikan",
+      "kategori": "Makanan Utama",
+      "asal": "Melayu Jambi",
+      "provinsi": "Jambi",
+      "deskripsi": "Gulai ikan patin dengan tempoyak (durian fermentasi) yang memberi rasa asam, gurih, dan aroma durian khas Jambi.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "500 g ikan patin, potong",
+        "3 sdm tempoyak",
+        "Bumbu halus: cabai merah, bawang merah, kunyit",
+        "500 ml air",
+        "Daun kunyit, serai, daun ruku-ruku",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Didihkan air bersama bumbu halus, tempoyak, dan serai.",
+        "Masukkan ikan, masak dengan api sedang.",
+        "Tambahkan daun kunyit dan ruku-ruku, beri garam.",
+        "Masak hingga ikan matang dan kuah sedikit menyusut."
+      ],
+      "harga": [
+        25000,
+        10000,
+        7000,
+        0,
+        3000,
+        500
+      ],
+      "wiki": "Tempoyak",
+      "kota_asal": "Jambi",
+      "lat": -1.6101,
+      "lon": 103.6131
+    },
+    {
+      "id": 43,
+      "nama": "Tekwan",
+      "kategori": "Sup & Soto",
+      "asal": "Palembang",
+      "provinsi": "Sumatera Selatan",
+      "deskripsi": "Sup bola ikan khas Palembang dengan kuah udang bening, bengkuang, jamur kuping, dan soun.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "300 g ikan tenggiri giling",
+        "150 g tepung sagu",
+        "1 liter kaldu kepala udang",
+        "100 g bengkuang, potong korek api",
+        "Jamur kuping dan soun secukupnya",
+        "Bawang putih, daun bawang, seledri, garam"
+      ],
+      "langkah": [
+        "Uleni ikan, sagu, sedikit air es, dan garam.",
+        "Bentuk kecil-kecil dan rebus hingga mengapung.",
+        "Tumis bawang putih, masukkan ke kaldu udang.",
+        "Masukkan bengkuang, jamur, soun, dan bola ikan, beri garam."
+      ],
+      "harga": [
+        35000,
+        3000,
+        10000,
+        3000,
+        6000,
+        4000
+      ],
+      "wiki": "Tekwan",
+      "kota_asal": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754
+    },
+    {
+      "id": 44,
+      "nama": "Pindang Ikan Patin",
+      "kategori": "Sup & Soto",
+      "asal": "Palembang",
+      "provinsi": "Sumatera Selatan",
+      "deskripsi": "Sup ikan berkuah bening kekuningan yang segar, asam, dan pedas khas Palembang dengan potongan nanas.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "750 g ikan patin, potong",
+        "1/4 buah nanas, potong",
+        "Bumbu iris: bawang merah, bawang putih, cabai rawit, jahe, lengkuas",
+        "2 batang serai dan daun salam",
+        "Daun kemangi",
+        "Gula, garam, dan air asam"
+      ],
+      "langkah": [
+        "Rebus air dengan bumbu iris, serai, dan salam.",
+        "Masukkan nanas dan ikan.",
+        "Beri gula, garam, dan air asam.",
+        "Masak hingga ikan matang, tambahkan kemangi."
+      ],
+      "harga": [
+        35000,
+        5000,
+        7000,
+        2000,
+        2000,
+        2000
+      ],
+      "wiki": "Pindang",
+      "kota_asal": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754
+    },
+    {
+      "id": 45,
+      "nama": "Mie Celor",
+      "kategori": "Makanan Utama",
+      "asal": "Palembang",
+      "provinsi": "Sumatera Selatan",
+      "deskripsi": "Mi khas Palembang berkuah santan kental dan kaldu udang, disajikan dengan telur rebus dan tauge.",
+      "durasi_menit": 40,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "300 g mi kuning tebal",
+        "200 g udang, ambil kaldunya",
+        "500 ml santan kental",
+        "Bumbu halus: bawang merah, bawang putih, kemiri, ebi",
+        "Tauge, telur rebus, daun bawang, bawang goreng"
+      ],
+      "langkah": [
+        "Tumis bumbu halus, masukkan kaldu udang.",
+        "Tuang santan dan masak hingga kental.",
+        "Seduh mi dan tauge sebentar.",
+        "Siram mi dengan kuah, beri udang, telur, dan taburan."
+      ],
+      "harga": [
+        8000,
+        20000,
+        8000,
+        8000,
+        9000
+      ],
+      "wiki": "Mi celor",
+      "kota_asal": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754
+    },
+    {
+      "id": 46,
+      "nama": "Mie Bangka",
+      "kategori": "Makanan Utama",
+      "asal": "Bangka",
+      "provinsi": "Kepulauan Bangka Belitung",
+      "deskripsi": "Mi kenyal khas Bangka yang diaduk dengan minyak bawang dan kecap, disajikan dengan irisan daging, tauge, dan kuah bakso ikan.",
+      "durasi_menit": 30,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "300 g mi telur kenyal",
+        "150 g daging ayam cincang tumis",
+        "100 g tauge",
+        "3 sdm minyak bawang putih",
+        "Kecap asin, kecap manis, merica",
+        "Kuah kaldu dan bakso ikan"
+      ],
+      "langkah": [
+        "Rebus mi dan tauge, tiriskan.",
+        "Aduk mi dengan minyak bawang, kecap, dan merica.",
+        "Beri topping daging ayam.",
+        "Sajikan dengan semangkuk kuah bakso ikan."
+      ],
+      "harga": [
+        8000,
+        12000,
+        2000,
+        3000,
+        4000,
+        10000
+      ],
+      "wiki": "Mi bangka",
+      "kota_asal": "Pangkalpinang",
+      "lat": -2.1316,
+      "lon": 106.1169
+    },
+    {
+      "id": 47,
+      "nama": "Lempah Kuning",
+      "kategori": "Sup & Soto",
+      "asal": "Bangka",
+      "provinsi": "Kepulauan Bangka Belitung",
+      "deskripsi": "Sup ikan berkuah kuning cerah khas Bangka Belitung dengan rasa asam segar dari nanas dan belacan.",
+      "durasi_menit": 40,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "panas"
+      ],
+      "bahan": [
+        "500 g ikan kakap atau ekor kuning",
+        "1/4 buah nanas, potong",
+        "Bumbu halus: kunyit, cabai, bawang merah, lengkuas, belacan",
+        "1 liter air",
+        "Asam kandis, gula, dan garam"
+      ],
+      "langkah": [
+        "Rebus air bersama bumbu halus hingga mendidih.",
+        "Masukkan nanas dan asam kandis.",
+        "Masukkan ikan, masak hingga matang.",
+        "Bumbui dengan gula dan garam."
+      ],
+      "harga": [
+        40000,
+        5000,
+        8000,
+        0,
+        3000
+      ],
+      "wiki": "Lempah kuning",
+      "kota_asal": "Pangkalpinang",
+      "lat": -2.1316,
+      "lon": 106.1169
+    },
+    {
+      "id": 48,
+      "nama": "Martabak Manis",
+      "kategori": "Camilan",
+      "asal": "Bangka",
+      "provinsi": "Kepulauan Bangka Belitung",
+      "deskripsi": "Terang bulan berpori yang konon berasal dari Bangka, diolesi mentega dan diberi isian cokelat, kacang, dan susu kental manis.",
+      "durasi_menit": 90,
+      "porsi": 8,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "250 g tepung terigu",
+        "2 butir telur",
+        "300 ml susu cair",
+        "1/2 sdt soda kue dan 1 sdt ragi",
+        "Mentega",
+        "Isian: meses cokelat, kacang sangrai, susu kental manis"
+      ],
+      "langkah": [
+        "Campur tepung, telur, susu, gula, dan ragi, diamkan 1 jam.",
+        "Masukkan soda kue, aduk rata.",
+        "Tuang ke wajan martabak panas, tunggu berpori lalu tutup.",
+        "Olesi mentega, beri isian, lipat dan potong."
+      ],
+      "harga": [
+        4000,
+        4000,
+        6000,
+        2000,
+        8000,
+        15000
+      ],
+      "wiki": "Martabak manis",
+      "kota_asal": "Pangkalpinang",
+      "lat": -2.1316,
+      "lon": 106.1169
+    },
+    {
+      "id": 49,
+      "nama": "Pendap",
+      "kategori": "Makanan Utama",
+      "asal": "Bengkulu",
+      "provinsi": "Bengkulu",
+      "deskripsi": "Ikan berbumbu kelapa parut yang dibungkus daun talas dan daun pisang, lalu dikukus berjam-jam hingga bumbu meresap.",
+      "durasi_menit": 300,
+      "porsi": 4,
+      "tingkat": "Sulit",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "500 g ikan kembung atau tongkol",
+        "200 g kelapa parut",
+        "20 lembar daun talas",
+        "Bumbu halus: cabai, bawang merah, kunyit, lengkuas, serai",
+        "Daun pisang untuk membungkus",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Campur kelapa parut dengan bumbu halus dan garam.",
+        "Lumuri ikan dengan campuran kelapa.",
+        "Bungkus dengan daun talas, lalu daun pisang.",
+        "Kukus selama 4 sampai 5 jam."
+      ],
+      "harga": [
+        30000,
+        6000,
+        5000,
+        9000,
+        3000,
+        500
+      ],
+      "wiki": "Pendap",
+      "kota_asal": "Bengkulu",
+      "lat": -3.8004,
+      "lon": 102.2655
+    },
+    {
+      "id": 50,
+      "nama": "Lempok Durian",
+      "kategori": "Camilan",
+      "asal": "Bengkulu",
+      "provinsi": "Bengkulu",
+      "deskripsi": "Dodol durian khas Bengkulu yang legit dan harum, dimasak lama hingga kalis dan berwarna cokelat keemasan.",
+      "durasi_menit": 120,
+      "porsi": 10,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "1 kg daging durian",
+        "250 g gula pasir",
+        "Sejumput garam",
+        "Daun pisang atau plastik untuk membungkus"
+      ],
+      "langkah": [
+        "Masak durian dan gula dengan api kecil.",
+        "Aduk terus selama sekitar 2 jam hingga kalis.",
+        "Tambahkan garam, aduk rata.",
+        "Dinginkan, lalu bentuk dan bungkus."
+      ],
+      "harga": [
+        60000,
+        5000,
+        500,
+        3000
+      ],
+      "wiki": "Lempok",
+      "kota_asal": "Bengkulu",
+      "lat": -3.8004,
+      "lon": 102.2655
+    },
+    {
+      "id": 51,
+      "nama": "Seruit",
+      "kategori": "Makanan Utama",
+      "asal": "Lampung",
+      "provinsi": "Lampung",
+      "deskripsi": "Hidangan ikan bakar khas Lampung yang dicampur sambal terasi, tempoyak, dan lalapan, biasa dimakan bersama-sama (nyeruit).",
+      "durasi_menit": 40,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "2 ekor ikan baung atau gurame, bakar",
+        "Sambal: cabai, terasi, tomat, bawang merah",
+        "2 sdm tempoyak",
+        "Lalapan: terung, timun, petai, kemangi",
+        "Jeruk nipis dan garam"
+      ],
+      "langkah": [
+        "Bakar ikan hingga matang.",
+        "Ulek sambal terasi, campur dengan tempoyak.",
+        "Suwir ikan dan campurkan ke sambal.",
+        "Sajikan dengan lalapan dan nasi hangat."
+      ],
+      "harga": [
+        40000,
+        8000,
+        6000,
+        10000,
+        2000
+      ],
+      "wiki": "Seruit",
+      "kota_asal": "Bandar Lampung",
+      "lat": -5.3971,
+      "lon": 105.2668
+    },
+    {
+      "id": 52,
+      "nama": "Sate Bandeng",
+      "kategori": "Makanan Utama",
+      "asal": "Banten",
+      "provinsi": "Banten",
+      "deskripsi": "Bandeng tanpa duri yang dagingnya dihaluskan dengan bumbu dan santan, dimasukkan kembali ke kulitnya, lalu dibakar.",
+      "durasi_menit": 120,
+      "porsi": 4,
+      "tingkat": "Sulit",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "2 ekor ikan bandeng ukuran sedang",
+        "200 ml santan kental",
+        "Bumbu halus: bawang merah, bawang putih, cabai, ketumbar, gula merah",
+        "Bilah bambu untuk menjepit",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Lemaskan bandeng, keluarkan daging dan durinya tanpa merusak kulit.",
+        "Haluskan daging ikan dengan bumbu dan santan, tumis sebentar.",
+        "Masukkan kembali ke kulit ikan, jepit dengan bambu.",
+        "Bakar perlahan hingga harum."
+      ],
+      "harga": [
+        40000,
+        4000,
+        9000,
+        3000,
+        500
+      ],
+      "wiki": "Sate bandeng",
+      "kota_asal": "Serang",
+      "lat": -6.12,
+      "lon": 106.1503
+    },
+    {
+      "id": 53,
+      "nama": "Sate Maranggi",
+      "kategori": "Makanan Utama",
+      "asal": "Purwakarta",
+      "provinsi": "Jawa Barat",
+      "deskripsi": "Sate daging sapi khas Purwakarta yang dibumbui sebelum dibakar, disajikan dengan sambal oncom atau sambal tomat dan nasi uli.",
+      "durasi_menit": 90,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g daging sapi, potong dadu",
+        "Bumbu: ketumbar, bawang putih, kecap manis, gula merah, cuka",
+        "Sambal tomat: tomat, cabai rawit, bawang merah",
+        "Tusuk sate",
+        "Nasi uli (ketan) atau nasi hangat"
+      ],
+      "langkah": [
+        "Rendam daging dalam bumbu minimal 1 jam.",
+        "Tusuk daging dengan tusuk sate.",
+        "Bakar sambil sesekali diolesi sisa bumbu.",
+        "Sajikan dengan sambal tomat dan nasi."
+      ],
+      "harga": [
+        70000,
+        9000,
+        6000,
+        3000,
+        8000
+      ],
+      "wiki": "Sate maranggi",
+      "kota_asal": "Purwakarta",
+      "lat": -6.5569,
+      "lon": 107.4431
+    },
+    {
+      "id": 54,
+      "nama": "Bajigur",
+      "kategori": "Minuman",
+      "asal": "Sunda",
+      "provinsi": "Jawa Barat",
+      "deskripsi": "Minuman hangat Sunda dari santan, gula aren, dan jahe, nikmat diminum saat udara dingin di Bandung.",
+      "durasi_menit": 20,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 ml santan",
+        "100 g gula aren",
+        "2 ruas jahe, bakar dan memarkan",
+        "2 lembar daun pandan",
+        "1 sdt kopi bubuk (opsional)",
+        "Sejumput garam"
+      ],
+      "langkah": [
+        "Rebus santan bersama gula aren, jahe, dan pandan.",
+        "Aduk terus agar santan tidak pecah.",
+        "Tambahkan kopi dan garam.",
+        "Saring dan sajikan hangat."
+      ],
+      "harga": [
+        8000,
+        5000,
+        2000,
+        1000,
+        1000,
+        500
+      ],
+      "wiki": "Bajigur",
+      "kota_asal": "Bandung",
+      "lat": -6.9175,
+      "lon": 107.6191
+    },
+    {
+      "id": 55,
+      "nama": "Mie Kocok Bandung",
+      "kategori": "Sup & Soto",
+      "asal": "Bandung",
+      "provinsi": "Jawa Barat",
+      "deskripsi": "Mi kuning pipih dengan kuah kaldu kikil sapi yang gurih, tauge, dan bakso, ditaburi seledri dan bawang goreng.",
+      "durasi_menit": 120,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "400 g mi kuning pipih",
+        "500 g kikil sapi",
+        "150 g tauge",
+        "Bakso sapi secukupnya",
+        "Bumbu: bawang putih, jahe, merica, garam",
+        "Seledri, daun bawang, bawang goreng, jeruk nipis"
+      ],
+      "langkah": [
+        "Rebus kikil hingga empuk dengan bumbu, ambil kaldunya.",
+        "Seduh mi dan tauge dengan cara dikocok di air panas.",
+        "Tata mi, kikil, dan bakso di mangkuk.",
+        "Siram kuah panas, beri taburan dan jeruk nipis."
+      ],
+      "harga": [
+        10000,
+        35000,
+        3000,
+        15000,
+        4000,
+        5000
+      ],
+      "wiki": "Mi kocok",
+      "kota_asal": "Bandung",
+      "lat": -6.9175,
+      "lon": 107.6191
+    },
+    {
+      "id": 56,
+      "nama": "Soto Betawi",
+      "kategori": "Sup & Soto",
+      "asal": "Betawi",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Soto daging sapi berkuah santan dan susu yang gurih, khas Betawi, disajikan dengan emping dan tomat.",
+      "durasi_menit": 120,
+      "porsi": 5,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g daging dan jeroan sapi",
+        "500 ml santan dan 200 ml susu cair",
+        "Bumbu halus: bawang merah, bawang putih, kemiri, ketumbar, jahe",
+        "Serai, daun salam, daun jeruk, kayu manis",
+        "Tomat, kentang goreng, emping, daun bawang"
+      ],
+      "langkah": [
+        "Rebus daging hingga empuk, potong dan simpan kaldunya.",
+        "Tumis bumbu halus dan rempah hingga harum.",
+        "Masukkan ke kaldu, tuang santan dan susu.",
+        "Sajikan dengan daging, tomat, kentang, dan emping."
+      ],
+      "harga": [
+        70000,
+        12000,
+        9000,
+        4000,
+        12000
+      ],
+      "wiki": "Soto Betawi",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 57,
+      "nama": "Nasi Uduk Betawi",
+      "kategori": "Makanan Utama",
+      "asal": "Betawi",
+      "provinsi": "DKI Jakarta",
+      "deskripsi": "Nasi gurih yang dimasak dengan santan dan rempah, disajikan dengan semur jengkol, telur balado, bihun goreng, dan sambal kacang.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g beras",
+        "600 ml santan",
+        "Daun salam, serai, lengkuas, daun pandan",
+        "Lauk: telur balado, tempe orek, bihun goreng",
+        "Bawang goreng dan sambal kacang",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Didihkan santan bersama daun dan garam.",
+        "Masukkan beras, aduk hingga santan terserap.",
+        "Kukus nasi hingga matang.",
+        "Sajikan dengan lauk, bawang goreng, dan sambal."
+      ],
+      "harga": [
+        8000,
+        8000,
+        3000,
+        20000,
+        6000,
+        500
+      ],
+      "wiki": "Nasi uduk",
+      "kota_asal": "Jakarta",
+      "lat": -6.1754,
+      "lon": 106.8272
+    },
+    {
+      "id": 58,
+      "nama": "Nasi Liwet Solo",
+      "kategori": "Makanan Utama",
+      "asal": "Solo",
+      "provinsi": "Jawa Tengah",
+      "deskripsi": "Nasi gurih bersantan khas Solo yang disajikan dengan sayur labu siam, suwiran ayam, telur, dan areh (santan kental).",
+      "durasi_menit": 75,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g beras",
+        "700 ml santan encer",
+        "Daun salam dan serai",
+        "Sayur labu siam bersantan",
+        "Ayam suwir dan telur rebus",
+        "Areh: santan kental yang dimasak hingga mengental"
+      ],
+      "langkah": [
+        "Masak beras dengan santan, salam, serai, dan garam.",
+        "Masak sayur labu siam bersantan pedas.",
+        "Buat areh dengan memasak santan kental hingga menggumpal.",
+        "Sajikan nasi dengan sayur, ayam, telur, dan areh."
+      ],
+      "harga": [
+        8000,
+        8000,
+        2000,
+        10000,
+        25000,
+        6000
+      ],
+      "wiki": "Nasi liwet",
+      "kota_asal": "Solo",
+      "lat": -7.5755,
+      "lon": 110.8243
+    },
+    {
+      "id": 59,
+      "nama": "Wedang Uwuh",
+      "kategori": "Minuman",
+      "asal": "Imogiri",
+      "provinsi": "DI Yogyakarta",
+      "deskripsi": "Minuman rempah khas Imogiri berwarna merah dari kayu secang, namanya berarti \"minuman sampah\" karena isinya daun dan kayu.",
+      "durasi_menit": 15,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "1 genggam serutan kayu secang",
+        "2 ruas jahe, bakar dan memarkan",
+        "Daun cengkih, daun kayu manis, daun pala",
+        "3 butir cengkih dan 1 batang kayu manis",
+        "Gula batu secukupnya",
+        "600 ml air panas"
+      ],
+      "langkah": [
+        "Masukkan semua bahan ke teko.",
+        "Seduh dengan air mendidih.",
+        "Diamkan 5 menit hingga warna merah keluar.",
+        "Sajikan hangat."
+      ],
+      "harga": [
+        3000,
+        2000,
+        3000,
+        3000,
+        3000,
+        0
+      ],
+      "wiki": "Wedang uwuh",
+      "kota_asal": "Imogiri",
+      "lat": -7.93,
+      "lon": 110.39
+    },
+    {
+      "id": 60,
+      "nama": "Bakpia Pathok",
+      "kategori": "Camilan",
+      "asal": "Yogyakarta",
+      "provinsi": "DI Yogyakarta",
+      "deskripsi": "Kue berkulit tipis berlapis dengan isian kacang hijau manis, oleh-oleh paling terkenal dari Pathok, Yogyakarta.",
+      "durasi_menit": 120,
+      "porsi": 20,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "Kulit A: 250 g terigu, 50 g gula, 75 ml minyak, air",
+        "Kulit B: 100 g terigu, 60 ml minyak",
+        "Isi: 250 g kacang hijau kupas, kukus dan haluskan",
+        "150 g gula pasir dan sejumput garam",
+        "Minyak untuk memanggang"
+      ],
+      "langkah": [
+        "Masak kacang hijau halus dengan gula hingga kalis, bulatkan.",
+        "Buat dua adonan kulit, bungkus kulit B dengan kulit A.",
+        "Gilas dan gulung beberapa kali agar berlapis.",
+        "Isi dengan kacang hijau, pipihkan.",
+        "Panggang di teflon atau oven hingga kecokelatan."
+      ],
+      "harga": [
+        6000,
+        3000,
+        8000,
+        3000,
+        3000
+      ],
+      "wiki": "Bakpia",
+      "kota_asal": "Yogyakarta",
+      "lat": -7.7956,
+      "lon": 110.3695
+    },
+    {
+      "id": 61,
+      "nama": "Tahu Campur",
+      "kategori": "Sup & Soto",
+      "asal": "Lamongan",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Campuran tahu goreng, perkedel singkong, lentho, selada, dan mi dengan kuah kaldu kikil berbumbu petis.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "4 buah tahu goreng",
+        "250 g kikil sapi rebus",
+        "Lentho atau perkedel singkong",
+        "Selada, tauge, mi kuning",
+        "Petis udang, cabai rawit, bawang putih",
+        "Kuah kaldu kikil berbumbu"
+      ],
+      "langkah": [
+        "Ulek petis dengan cabai dan bawang putih di piring.",
+        "Tata tahu, lentho, selada, tauge, dan mi.",
+        "Tambahkan kikil.",
+        "Siram dengan kuah kaldu panas."
+      ],
+      "harga": [
+        6000,
+        20000,
+        8000,
+        7000,
+        8000,
+        0
+      ],
+      "wiki": "Tahu campur",
+      "kota_asal": "Lamongan",
+      "lat": -7.1167,
+      "lon": 112.4167
+    },
+    {
+      "id": 62,
+      "nama": "Wingko Babat",
+      "kategori": "Camilan",
+      "asal": "Babat",
+      "provinsi": "Jawa Timur",
+      "deskripsi": "Kue kelapa dan tepung ketan dari Babat, Lamongan, yang dipanggang hingga permukaannya kecokelatan.",
+      "durasi_menit": 60,
+      "porsi": 10,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "250 g kelapa muda parut",
+        "200 g tepung ketan",
+        "150 g gula pasir",
+        "150 ml santan",
+        "1 butir telur dan sejumput garam"
+      ],
+      "langkah": [
+        "Campur semua bahan hingga rata.",
+        "Tuang ke loyang atau cetakan berolesi minyak.",
+        "Panggang dengan api kecil hingga kedua sisi kecokelatan."
+      ],
+      "harga": [
+        8000,
+        5000,
+        3000,
+        3000,
+        2000
+      ],
+      "wiki": "Wingko babat",
+      "kota_asal": "Babat",
+      "lat": -7.111,
+      "lon": 112.17
+    },
+    {
+      "id": 63,
+      "nama": "Lawar Bali",
+      "kategori": "Makanan Utama",
+      "asal": "Bali",
+      "provinsi": "Bali",
+      "deskripsi": "Campuran sayur, kelapa parut, dan daging cincang berbumbu base genep yang menjadi sajian penting di Bali.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "250 g kacang panjang, rebus dan iris halus",
+        "100 g kelapa parut sangrai",
+        "200 g daging ayam cincang, tumis",
+        "Base genep: bawang merah, bawang putih, kencur, kunyit, cabai, terasi",
+        "Bawang goreng, jeruk limau, garam"
+      ],
+      "langkah": [
+        "Tumis base genep hingga matang.",
+        "Campur kacang panjang, kelapa, dan daging.",
+        "Masukkan bumbu, aduk rata.",
+        "Beri perasan limau dan bawang goreng sebelum disajikan."
+      ],
+      "harga": [
+        5000,
+        4000,
+        15000,
+        10000,
+        4000
+      ],
+      "wiki": "Lawar",
+      "kota_asal": "Gianyar",
+      "lat": -8.544,
+      "lon": 115.3255
+    },
+    {
+      "id": 64,
+      "nama": "Ayam Taliwang",
+      "kategori": "Makanan Utama",
+      "asal": "Sasak",
+      "provinsi": "Nusa Tenggara Barat",
+      "deskripsi": "Ayam kampung muda bakar khas Lombok yang pedas menyengat dari cabai kering dan terasi, disajikan dengan plecing kangkung.",
+      "durasi_menit": 60,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung muda, belah",
+        "Bumbu halus: cabai merah kering, cabai rawit, bawang merah, bawang putih, terasi, kencur",
+        "2 buah tomat",
+        "Gula merah dan garam",
+        "Minyak goreng dan jeruk limau"
+      ],
+      "langkah": [
+        "Tumis bumbu halus dan tomat hingga matang, beri gula dan garam.",
+        "Panggang ayam setengah matang.",
+        "Lumuri ayam dengan bumbu.",
+        "Bakar kembali sambil diolesi bumbu hingga matang."
+      ],
+      "harga": [
+        55000,
+        12000,
+        3000,
+        2000,
+        4000
+      ],
+      "wiki": "Ayam taliwang",
+      "kota_asal": "Mataram",
+      "lat": -8.5833,
+      "lon": 116.1167
+    },
+    {
+      "id": 65,
+      "nama": "Plecing Kangkung",
+      "kategori": "Makanan Utama",
+      "asal": "Sasak",
+      "provinsi": "Nusa Tenggara Barat",
+      "deskripsi": "Kangkung Lombok rebus yang renyah dengan sambal tomat terasi pedas, tauge, dan kacang goreng.",
+      "durasi_menit": 20,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "panas",
+        "cerah"
+      ],
+      "bahan": [
+        "2 ikat kangkung Lombok",
+        "100 g tauge",
+        "Sambal: cabai rawit, tomat, terasi, garam",
+        "Perasan jeruk limau",
+        "Kacang tanah goreng"
+      ],
+      "langkah": [
+        "Rebus kangkung dan tauge sebentar, tiriskan.",
+        "Ulek sambal dan beri perasan limau.",
+        "Tata sayur, siram sambal, taburi kacang."
+      ],
+      "harga": [
+        8000,
+        2000,
+        6000,
+        2000,
+        4000
+      ],
+      "wiki": "Plecing kangkung",
+      "kota_asal": "Mataram",
+      "lat": -8.5833,
+      "lon": 116.1167
+    },
+    {
+      "id": 66,
+      "nama": "Se'i Sapi",
+      "kategori": "Makanan Utama",
+      "asal": "Rote",
+      "provinsi": "Nusa Tenggara Timur",
+      "deskripsi": "Daging sapi asap khas Kupang yang diiris memanjang, diasap dengan kayu kosambi hingga harum, disajikan dengan sambal lu’at.",
+      "durasi_menit": 240,
+      "porsi": 4,
+      "tingkat": "Sulit",
+      "populer": true,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "1 kg daging sapi, iris memanjang",
+        "Bumbu: garam, bawang putih, merica",
+        "Kayu dan daun kosambi untuk pengasapan",
+        "Sambal lu'at: cabai rawit, jeruk nipis, daun kemangi",
+        "Sayur bunga pepaya tumis sebagai pelengkap"
+      ],
+      "langkah": [
+        "Lumuri daging dengan bumbu, diamkan 1 jam.",
+        "Asap di atas bara kayu kosambi tertutup selama 3 jam.",
+        "Iris tipis daging asap.",
+        "Sajikan dengan sambal luat dan tumis bunga pepaya."
+      ],
+      "harga": [
+        130000,
+        4000,
+        10000,
+        6000,
+        8000
+      ],
+      "wiki": "Se'i",
+      "kota_asal": "Kupang",
+      "lat": -10.1772,
+      "lon": 123.607
+    },
+    {
+      "id": 67,
+      "nama": "Jagung Bose",
+      "kategori": "Makanan Utama",
+      "asal": "Timor",
+      "provinsi": "Nusa Tenggara Timur",
+      "deskripsi": "Bubur jagung pipil khas Timor yang dimasak dengan kacang merah dan santan, biasanya ditemani sambal dan ikan.",
+      "durasi_menit": 120,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g jagung pipil kering, rendam semalam",
+        "150 g kacang merah",
+        "300 ml santan",
+        "1,5 liter air",
+        "Labu kuning (opsional) dan garam"
+      ],
+      "langkah": [
+        "Rebus jagung dan kacang merah hingga empuk.",
+        "Masukkan labu kuning jika memakai.",
+        "Tuang santan, beri garam.",
+        "Masak hingga mengental."
+      ],
+      "harga": [
+        8000,
+        6000,
+        5000,
+        0,
+        4000
+      ],
+      "wiki": "Jagung bose",
+      "kota_asal": "Kupang",
+      "lat": -10.1772,
+      "lon": 123.607
+    },
+    {
+      "id": 68,
+      "nama": "Bubur Pedas Sambas",
+      "kategori": "Sup & Soto",
+      "asal": "Sambas",
+      "provinsi": "Kalimantan Barat",
+      "deskripsi": "Bubur beras sangrai khas Melayu Sambas berisi aneka sayur dan daun kesum; rasanya kaya rempah, bukan pedas cabai.",
+      "durasi_menit": 90,
+      "porsi": 5,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "150 g beras, sangrai lalu tumbuk kasar",
+        "100 g kelapa parut sangrai, tumbuk",
+        "Sayur: pakis, kangkung, daun kunyit, kacang panjang, ubi",
+        "Daun kesum secukupnya",
+        "Bumbu halus: bawang merah, kunyit, lengkuas, merica",
+        "Teri goreng dan kacang tanah goreng"
+      ],
+      "langkah": [
+        "Rebus beras tumbuk dengan bumbu hingga menjadi bubur.",
+        "Masukkan kelapa sangrai, ubi, dan kacang panjang.",
+        "Tambahkan sayuran hijau dan daun kesum.",
+        "Sajikan dengan teri dan kacang goreng."
+      ],
+      "harga": [
+        3000,
+        4000,
+        12000,
+        3000,
+        6000,
+        8000
+      ],
+      "wiki": "Bubur pedas",
+      "kota_asal": "Sambas",
+      "lat": 1.3622,
+      "lon": 109.3
+    },
+    {
+      "id": 69,
+      "nama": "Choipan",
+      "kategori": "Camilan",
+      "asal": "Pontianak",
+      "provinsi": "Kalimantan Barat",
+      "deskripsi": "Kue kukus berkulit tepung beras bening berisi bengkuang, kucai, atau talas, lalu disiram minyak bawang putih, khas Pontianak.",
+      "durasi_menit": 90,
+      "porsi": 20,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "200 g tepung beras dan 50 g tepung tapioka",
+        "400 ml air panas",
+        "300 g bengkuang, serut dan tumis",
+        "50 g ebi, haluskan",
+        "Bawang putih goreng dan minyaknya",
+        "Sambal cuka sebagai cocolan"
+      ],
+      "langkah": [
+        "Tumis bengkuang dengan ebi, garam, dan merica.",
+        "Siram tepung dengan air panas, uleni hingga kalis.",
+        "Pipihkan, isi tumisan bengkuang, bentuk setengah lingkaran.",
+        "Kukus 15 menit, siram minyak bawang putih."
+      ],
+      "harga": [
+        5000,
+        0,
+        6000,
+        6000,
+        4000,
+        4000
+      ],
+      "wiki": "Chai kue",
+      "kota_asal": "Pontianak",
+      "lat": -0.0263,
+      "lon": 109.3425
+    },
+    {
+      "id": 70,
+      "nama": "Juhu Singkah",
+      "kategori": "Sup & Soto",
+      "asal": "Dayak",
+      "provinsi": "Kalimantan Tengah",
+      "deskripsi": "Sayur rotan muda khas Dayak berkuah kuning dengan ikan baung atau ikan sungai, rasanya segar dan sedikit pahit.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "300 g umbut rotan muda, iris",
+        "500 g ikan baung, potong",
+        "Bumbu halus: kunyit, bawang merah, bawang putih, lengkuas",
+        "2 batang serai",
+        "1 liter air dan garam"
+      ],
+      "langkah": [
+        "Rebus umbut rotan sebentar untuk mengurangi pahit.",
+        "Didihkan air dengan bumbu halus dan serai.",
+        "Masukkan ikan dan rotan.",
+        "Masak hingga ikan matang, beri garam."
+      ],
+      "harga": [
+        10000,
+        30000,
+        7000,
+        1000,
+        1000
+      ],
+      "wiki": "Juhu singkah",
+      "kota_asal": "Palangka Raya",
+      "lat": -2.2096,
+      "lon": 113.9108
+    },
+    {
+      "id": 71,
+      "nama": "Ketupat Kandangan",
+      "kategori": "Makanan Utama",
+      "asal": "Kandangan",
+      "provinsi": "Kalimantan Selatan",
+      "deskripsi": "Ketupat dengan ikan gabus panggang (haruan) dan kuah santan kuning, paling nikmat dimakan dengan tangan.",
+      "durasi_menit": 90,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": true,
+      "cuaca": [
+        "cerah",
+        "sejuk"
+      ],
+      "bahan": [
+        "4 buah ketupat",
+        "2 ekor ikan gabus, panggang",
+        "800 ml santan",
+        "Bumbu halus: bawang merah, bawang putih, kunyit, ketumbar, jintan",
+        "Serai, daun salam, kayu manis",
+        "Sambal acan dan jeruk limau"
+      ],
+      "langkah": [
+        "Panggang ikan gabus hingga matang.",
+        "Tumis bumbu dan rempah, tuang santan.",
+        "Masukkan ikan, masak hingga bumbu meresap.",
+        "Sajikan dengan ketupat, sambal, dan perasan limau."
+      ],
+      "harga": [
+        10000,
+        40000,
+        12000,
+        9000,
+        3000,
+        5000
+      ],
+      "wiki": "Ketupat kandangan",
+      "kota_asal": "Kandangan",
+      "lat": -2.7765,
+      "lon": 115.2659
+    },
+    {
+      "id": 72,
+      "nama": "Bingka Kentang",
+      "kategori": "Camilan",
+      "asal": "Banjar",
+      "provinsi": "Kalimantan Selatan",
+      "deskripsi": "Kue basah khas Banjar berbentuk bunga dengan rasa manis legit, biasa menjadi takjil saat bulan Ramadan.",
+      "durasi_menit": 70,
+      "porsi": 8,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g kentang, kukus dan haluskan",
+        "4 butir telur",
+        "250 g gula pasir",
+        "500 ml santan kental",
+        "100 g tepung terigu",
+        "Margarin untuk olesan"
+      ],
+      "langkah": [
+        "Kocok telur dan gula.",
+        "Masukkan kentang, santan, dan tepung, aduk rata.",
+        "Tuang ke cetakan bingka berolesi margarin.",
+        "Panggang 45 menit hingga permukaannya kecokelatan."
+      ],
+      "harga": [
+        8000,
+        8000,
+        5000,
+        8000,
+        2000,
+        3000
+      ],
+      "wiki": "Bingka",
+      "kota_asal": "Banjarmasin",
+      "lat": -3.3186,
+      "lon": 114.5944
+    },
+    {
+      "id": 73,
+      "nama": "Ayam Cincane",
+      "kategori": "Makanan Utama",
+      "asal": "Kutai",
+      "provinsi": "Kalimantan Timur",
+      "deskripsi": "Ayam bakar khas Samarinda berwarna merah dengan bumbu bawang, cabai, dan gula merah, dulu disajikan saat pernikahan adat Kutai.",
+      "durasi_menit": 75,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "1 ekor ayam kampung",
+        "Bumbu halus: cabai merah, bawang merah, bawang putih, kemiri, ketumbar",
+        "3 sdm gula merah",
+        "300 ml santan",
+        "Serai, daun jeruk, dan garam"
+      ],
+      "langkah": [
+        "Tumis bumbu halus, masukkan ayam dan santan.",
+        "Masak hingga bumbu menyusut dan meresap.",
+        "Bakar ayam sambil dioles sisa bumbu.",
+        "Sajikan dengan nasi hangat."
+      ],
+      "harga": [
+        60000,
+        10000,
+        2000,
+        5000,
+        3000
+      ],
+      "wiki": "Ayam cincane",
+      "kota_asal": "Samarinda",
+      "lat": -0.5022,
+      "lon": 117.1536
+    },
+    {
+      "id": 74,
+      "nama": "Amplang",
+      "kategori": "Camilan",
+      "asal": "Samarinda",
+      "provinsi": "Kalimantan Timur",
+      "deskripsi": "Kerupuk ikan tenggiri renyah berbentuk melengkung, oleh-oleh khas Samarinda dan Balikpapan.",
+      "durasi_menit": 90,
+      "porsi": 10,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g ikan tenggiri giling",
+        "300 g tepung tapioka",
+        "2 butir telur",
+        "Bawang putih halus, garam, gula",
+        "Minyak goreng banyak"
+      ],
+      "langkah": [
+        "Uleni ikan, telur, bumbu, dan tapioka hingga kalis.",
+        "Bentuk kecil-kecil memanjang.",
+        "Masukkan ke minyak hangat, lalu besarkan api perlahan.",
+        "Goreng hingga mengembang dan renyah."
+      ],
+      "harga": [
+        55000,
+        5000,
+        4000,
+        3000,
+        10000
+      ],
+      "wiki": "Amplang",
+      "kota_asal": "Samarinda",
+      "lat": -0.5022,
+      "lon": 117.1536
+    },
+    {
+      "id": 75,
+      "nama": "Kepiting Soka Goreng",
+      "kategori": "Makanan Utama",
+      "asal": "Tarakan",
+      "provinsi": "Kalimantan Utara",
+      "deskripsi": "Kepiting cangkang lunak dari tambak Tarakan yang digoreng tepung sehingga bisa dimakan utuh bersama cangkangnya.",
+      "durasi_menit": 30,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "500 g kepiting soka",
+        "150 g tepung bumbu",
+        "1 butir telur",
+        "Bawang putih, garam, merica",
+        "Saus asam manis atau sambal",
+        "Minyak goreng"
+      ],
+      "langkah": [
+        "Bersihkan kepiting, lumuri bawang putih, garam, dan merica.",
+        "Celup ke telur, lalu gulingkan di tepung bumbu.",
+        "Goreng hingga kering keemasan.",
+        "Sajikan dengan saus."
+      ],
+      "harga": [
+        70000,
+        5000,
+        2000,
+        3000,
+        5000,
+        6000
+      ],
+      "wiki": "Kepiting soka",
+      "kota_asal": "Tarakan",
+      "lat": 3.3,
+      "lon": 117.6333
+    },
+    {
+      "id": 76,
+      "nama": "Tinutuan",
+      "kategori": "Sup & Soto",
+      "asal": "Minahasa",
+      "provinsi": "Sulawesi Utara",
+      "deskripsi": "Bubur Manado berisi labu kuning, jagung, ubi, dan sayuran hijau, dimakan dengan ikan asin dan sambal roa.",
+      "durasi_menit": 60,
+      "porsi": 5,
+      "tingkat": "Mudah",
+      "populer": true,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "150 g beras",
+        "300 g labu kuning dan 1 buah ubi, potong",
+        "2 buah jagung, pipil",
+        "Sayur: kangkung, bayam, daun gedi, kemangi",
+        "Ikan asin goreng dan sambal roa",
+        "Garam dan 2 liter air"
+      ],
+      "langkah": [
+        "Rebus beras, labu, ubi, dan jagung hingga menjadi bubur.",
+        "Hancurkan labu agar bubur berwarna kuning.",
+        "Masukkan sayuran hijau dan kemangi.",
+        "Sajikan dengan ikan asin dan sambal roa."
+      ],
+      "harga": [
+        3000,
+        8000,
+        6000,
+        10000,
+        15000,
+        500
+      ],
+      "wiki": "Tinutuan",
+      "kota_asal": "Manado",
+      "lat": 1.4748,
+      "lon": 124.8421
+    },
+    {
+      "id": 77,
+      "nama": "Klappertaart",
+      "kategori": "Camilan",
+      "asal": "Manado",
+      "provinsi": "Sulawesi Utara",
+      "deskripsi": "Kue kelapa muda peninggalan Belanda yang lembut dan creamy, dengan kismis dan taburan kayu manis.",
+      "durasi_menit": 75,
+      "porsi": 8,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "2 buah daging kelapa muda, kerok",
+        "500 ml susu cair",
+        "3 butir kuning telur",
+        "100 g gula dan 40 g tepung maizena",
+        "50 g margarin, kismis, kenari",
+        "Kayu manis bubuk"
+      ],
+      "langkah": [
+        "Masak susu, gula, maizena, dan margarin hingga mengental.",
+        "Masukkan kuning telur dan kelapa muda, aduk rata.",
+        "Tuang ke wadah tahan panas, beri kismis dan kenari.",
+        "Panggang 30 menit, taburi kayu manis."
+      ],
+      "harga": [
+        20000,
+        10000,
+        6000,
+        4000,
+        15000,
+        2000
+      ],
+      "wiki": "Klappertaart",
+      "kota_asal": "Manado",
+      "lat": 1.4748,
+      "lon": 124.8421
+    },
+    {
+      "id": 78,
+      "nama": "Ayam Rica-Rica",
+      "kategori": "Makanan Utama",
+      "asal": "Minahasa",
+      "provinsi": "Sulawesi Utara",
+      "deskripsi": "Ayam berbumbu cabai pedas khas Manado yang harum daun kemangi, daun jeruk, dan serai.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "panas"
+      ],
+      "bahan": [
+        "1 ekor ayam, potong",
+        "Bumbu halus: cabai merah, cabai rawit, bawang merah, bawang putih, jahe",
+        "2 batang serai dan 5 lembar daun jeruk",
+        "1 ikat daun kemangi",
+        "Garam, gula, dan jeruk nipis"
+      ],
+      "langkah": [
+        "Lumuri ayam dengan jeruk nipis dan garam, goreng setengah matang.",
+        "Tumis bumbu halus, serai, dan daun jeruk.",
+        "Masukkan ayam dan sedikit air, masak hingga kering.",
+        "Tambahkan kemangi sebelum diangkat."
+      ],
+      "harga": [
+        45000,
+        12000,
+        3000,
+        2000,
+        2000
+      ],
+      "wiki": "Rica-rica",
+      "kota_asal": "Manado",
+      "lat": 1.4748,
+      "lon": 124.8421
+    },
+    {
+      "id": 79,
+      "nama": "Ilabulo",
+      "kategori": "Camilan",
+      "asal": "Gorontalo",
+      "provinsi": "Gorontalo",
+      "deskripsi": "Olahan sagu dengan ati ampela ayam yang dibungkus daun pisang lalu dibakar, makanan khas Gorontalo.",
+      "durasi_menit": 60,
+      "porsi": 6,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "250 g tepung sagu",
+        "200 g ati ampela ayam, rebus dan potong kecil",
+        "200 ml santan",
+        "Bumbu halus: bawang merah, bawang putih, cabai, merica",
+        "Daun pisang",
+        "Garam secukupnya"
+      ],
+      "langkah": [
+        "Tumis bumbu dan ati ampela.",
+        "Campur dengan sagu dan santan hingga menjadi adonan.",
+        "Bungkus dengan daun pisang.",
+        "Kukus 20 menit, lalu bakar hingga harum."
+      ],
+      "harga": [
+        5000,
+        15000,
+        4000,
+        6000,
+        3000,
+        500
+      ],
+      "wiki": "Ilabulo",
+      "kota_asal": "Gorontalo",
+      "lat": 0.5435,
+      "lon": 123.0568
+    },
+    {
+      "id": 80,
+      "nama": "Kaledo",
+      "kategori": "Sup & Soto",
+      "asal": "Kaili",
+      "provinsi": "Sulawesi Tengah",
+      "deskripsi": "Sup kaki sapi khas Palu dengan kuah bening yang asam pedas dari asam jawa muda, disantap dengan singkong rebus.",
+      "durasi_menit": 180,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "sejuk"
+      ],
+      "bahan": [
+        "1,5 kg kaki sapi dengan sumsum",
+        "10 buah asam jawa muda",
+        "Cabai rawit hijau, ulek",
+        "3 liter air",
+        "Garam dan bawang goreng",
+        "Singkong rebus sebagai pelengkap"
+      ],
+      "langkah": [
+        "Rebus kaki sapi dengan api kecil hingga daging lepas dari tulang.",
+        "Masukkan asam jawa muda dan cabai.",
+        "Beri garam, masak 15 menit lagi.",
+        "Sajikan dengan bawang goreng dan singkong rebus."
+      ],
+      "harga": [
+        90000,
+        5000,
+        4000,
+        0,
+        3000,
+        5000
+      ],
+      "wiki": "Kaledo",
+      "kota_asal": "Palu",
+      "lat": -0.8917,
+      "lon": 119.8707
+    },
+    {
+      "id": 81,
+      "nama": "Jepa",
+      "kategori": "Makanan Utama",
+      "asal": "Mandar",
+      "provinsi": "Sulawesi Barat",
+      "deskripsi": "Roti pipih dari singkong parut dan kelapa yang dipanggang di cetakan tanah liat, makanan pokok orang Mandar.",
+      "durasi_menit": 30,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "1 kg singkong, parut dan peras",
+        "200 g kelapa parut",
+        "Sejumput garam",
+        "Ikan bakar dan sambal sebagai teman makan"
+      ],
+      "langkah": [
+        "Keringkan singkong parut hingga hampir kering.",
+        "Campur dengan kelapa parut dan garam.",
+        "Panggang di cetakan atau wajan datar hingga padat.",
+        "Sajikan dengan ikan bakar."
+      ],
+      "harga": [
+        8000,
+        6000,
+        500,
+        25000
+      ],
+      "wiki": "Jepa",
+      "kota_asal": "Mamuju",
+      "lat": -2.6748,
+      "lon": 118.8885
+    },
+    {
+      "id": 82,
+      "nama": "Kapurung",
+      "kategori": "Sup & Soto",
+      "asal": "Luwu",
+      "provinsi": "Sulawesi Selatan",
+      "deskripsi": "Bola-bola sagu dalam kuah ikan dan sayuran yang asam segar, khas Tana Luwu, Palopo.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "250 g sagu basah",
+        "500 ml air mendidih",
+        "300 g ikan tongkol, rebus dan suwir",
+        "Sayur: kangkung, kacang panjang, jagung, terung",
+        "Kacang tanah sangrai, tumbuk",
+        "Jeruk nipis, cabai, garam"
+      ],
+      "langkah": [
+        "Siram sagu dengan air mendidih, aduk hingga bening dan lengket.",
+        "Rebus sayuran dan ikan dalam kuah berbumbu.",
+        "Gulung sagu kecil-kecil dengan sumpit, masukkan ke kuah.",
+        "Beri kacang tumbuk dan perasan jeruk nipis."
+      ],
+      "harga": [
+        6000,
+        0,
+        20000,
+        12000,
+        4000,
+        3000
+      ],
+      "wiki": "Kapurung",
+      "kota_asal": "Palopo",
+      "lat": -2.9925,
+      "lon": 120.1969
+    },
+    {
+      "id": 83,
+      "nama": "Sinonggi",
+      "kategori": "Makanan Utama",
+      "asal": "Tolaki",
+      "provinsi": "Sulawesi Tenggara",
+      "deskripsi": "Sagu kental khas suku Tolaki yang dimakan dengan kuah ikan berbumbu dan sayur bening.",
+      "durasi_menit": 40,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "250 g sagu",
+        "Air mendidih secukupnya",
+        "500 g ikan, masak kuah kuning",
+        "Sayur bening: kangkung dan daun kelor",
+        "Sambal tomat dan jeruk nipis"
+      ],
+      "langkah": [
+        "Encerkan sagu dengan sedikit air dingin.",
+        "Siram air mendidih sambil diaduk hingga bening dan kental.",
+        "Siapkan kuah ikan dan sayur bening.",
+        "Ambil sagu dengan sumpit, celupkan ke kuah ikan."
+      ],
+      "harga": [
+        6000,
+        0,
+        30000,
+        6000,
+        5000
+      ],
+      "wiki": "Sagu",
+      "kota_asal": "Kendari",
+      "lat": -3.9985,
+      "lon": 122.5129
+    },
+    {
+      "id": 84,
+      "nama": "Bagea",
+      "kategori": "Camilan",
+      "asal": "Maluku",
+      "provinsi": "Maluku",
+      "deskripsi": "Kue kering keras dari tepung sagu dan kenari khas Maluku, harum cengkih dan kayu manis.",
+      "durasi_menit": 60,
+      "porsi": 20,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "250 g tepung sagu",
+        "100 g kenari, cincang",
+        "100 g gula pasir",
+        "1 butir telur",
+        "Cengkih dan kayu manis bubuk"
+      ],
+      "langkah": [
+        "Campur semua bahan hingga bisa dibentuk.",
+        "Bentuk lonjong kecil.",
+        "Panggang 40 menit hingga kering dan keras."
+      ],
+      "harga": [
+        5000,
+        20000,
+        2000,
+        2000,
+        3000
+      ],
+      "wiki": "Bagea",
+      "kota_asal": "Ambon",
+      "lat": -3.6954,
+      "lon": 128.1814
+    },
+    {
+      "id": 85,
+      "nama": "Ikan Kuah Kuning Ambon",
+      "kategori": "Sup & Soto",
+      "asal": "Maluku",
+      "provinsi": "Maluku",
+      "deskripsi": "Ikan tongkol atau cakalang berkuah kuning segar dengan belimbing wuluh dan kemangi, teman wajib papeda di Ambon.",
+      "durasi_menit": 40,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "panas"
+      ],
+      "bahan": [
+        "500 g ikan cakalang atau tongkol",
+        "Bumbu halus: kunyit, bawang merah, bawang putih, kemiri, jahe",
+        "5 buah belimbing wuluh",
+        "2 batang serai dan daun jeruk",
+        "Kemangi dan garam"
+      ],
+      "langkah": [
+        "Tumis bumbu halus dan serai.",
+        "Tuang air, masukkan belimbing wuluh.",
+        "Masukkan ikan dan masak hingga matang.",
+        "Tambahkan kemangi dan garam."
+      ],
+      "harga": [
+        30000,
+        8000,
+        3000,
+        2000,
+        2000
+      ],
+      "wiki": "Sup ikan",
+      "kota_asal": "Ambon",
+      "lat": -3.6954,
+      "lon": 128.1814
+    },
+    {
+      "id": 86,
+      "nama": "Gohu Ikan",
+      "kategori": "Makanan Utama",
+      "asal": "Ternate",
+      "provinsi": "Maluku Utara",
+      "deskripsi": "Ikan tuna segar mentah yang \"dimatangkan\" dengan jeruk lemon cui, disiram minyak panas, kacang, dan kemangi, ala Ternate.",
+      "durasi_menit": 20,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "panas",
+        "cerah"
+      ],
+      "bahan": [
+        "300 g ikan tuna segar kualitas sashimi, potong dadu",
+        "5 buah jeruk lemon cui atau jeruk nipis",
+        "Bawang merah, cabai rawit, kemangi",
+        "2 sdm kacang tanah goreng",
+        "3 sdm minyak kelapa panas dan garam"
+      ],
+      "langkah": [
+        "Rendam ikan dengan perasan jeruk dan garam 10 menit.",
+        "Tambahkan bawang merah, cabai, dan kemangi.",
+        "Siram dengan minyak kelapa panas.",
+        "Taburi kacang goreng, sajikan segera."
+      ],
+      "harga": [
+        45000,
+        4000,
+        5000,
+        2000,
+        3000
+      ],
+      "wiki": "Gohu ikan",
+      "kota_asal": "Ternate",
+      "lat": 0.79,
+      "lon": 127.38
+    },
+    {
+      "id": 87,
+      "nama": "Aunu Senebre",
+      "kategori": "Makanan Utama",
+      "asal": "Sentani",
+      "provinsi": "Papua",
+      "deskripsi": "Nasi dengan teri dan parutan kelapa yang dibumbui daun talas, khas masyarakat sekitar Danau Sentani.",
+      "durasi_menit": 30,
+      "porsi": 3,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah"
+      ],
+      "bahan": [
+        "3 piring nasi putih",
+        "100 g ikan teri",
+        "100 g kelapa parut",
+        "5 lembar daun talas muda, iris",
+        "Bawang merah, cabai, garam"
+      ],
+      "langkah": [
+        "Tumis bawang merah, cabai, dan teri.",
+        "Masukkan kelapa parut dan daun talas, aduk hingga layu.",
+        "Masukkan nasi, aduk rata, beri garam.",
+        "Masak hingga harum, sajikan hangat."
+      ],
+      "harga": [
+        6000,
+        10000,
+        4000,
+        3000,
+        4000
+      ],
+      "wiki": "Aunu senebre",
+      "kota_asal": "Sentani",
+      "lat": -2.564,
+      "lon": 140.515
+    },
+    {
+      "id": 88,
+      "nama": "Sagu Bakar",
+      "kategori": "Camilan",
+      "asal": "Papua Selatan",
+      "provinsi": "Papua Selatan",
+      "deskripsi": "Sagu yang dicetak lalu dibakar hingga keras di luar, kenyal di dalam, dimakan bersama kopi atau teh di pagi hari.",
+      "durasi_menit": 30,
+      "porsi": 6,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "sejuk"
+      ],
+      "bahan": [
+        "500 g tepung sagu kering",
+        "100 g kelapa parut",
+        "50 g gula merah, sisir (opsional)",
+        "Sejumput garam"
+      ],
+      "langkah": [
+        "Campur sagu, kelapa, gula, dan garam.",
+        "Masukkan ke cetakan sagu dari tanah liat yang sudah panas.",
+        "Bakar 15 menit hingga matang.",
+        "Sajikan hangat dengan kopi atau teh."
+      ],
+      "harga": [
+        10000,
+        4000,
+        2000,
+        500
+      ],
+      "wiki": "Sagu bakar",
+      "kota_asal": "Merauke",
+      "lat": -8.4932,
+      "lon": 140.4018
+    },
+    {
+      "id": 89,
+      "nama": "Ikan Bakar Manokwari",
+      "kategori": "Makanan Utama",
+      "asal": "Manokwari",
+      "provinsi": "Papua Barat",
+      "deskripsi": "Ikan laut segar bakar dengan sambal colo-colo dari tomat, bawang, cabai, dan jeruk, khas pesisir Papua Barat.",
+      "durasi_menit": 45,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "cerah",
+        "panas"
+      ],
+      "bahan": [
+        "2 ekor ikan kakap merah",
+        "Bumbu oles: bawang putih, kunyit, garam, minyak",
+        "Sambal colo-colo: tomat, bawang merah, cabai rawit, kecap, jeruk",
+        "Kemangi"
+      ],
+      "langkah": [
+        "Lumuri ikan dengan bumbu oles, diamkan 15 menit.",
+        "Bakar ikan di atas bara hingga matang.",
+        "Iris bahan sambal, campur dengan kecap dan perasan jeruk.",
+        "Sajikan ikan dengan sambal colo-colo."
+      ],
+      "harga": [
+        70000,
+        4000,
+        8000,
+        2000
+      ],
+      "wiki": "Ikan bakar",
+      "kota_asal": "Manokwari",
+      "lat": -0.8615,
+      "lon": 134.062
+    },
+    {
+      "id": 90,
+      "nama": "Udang Selingkuh",
+      "kategori": "Makanan Utama",
+      "asal": "Wamena",
+      "provinsi": "Papua Pegunungan",
+      "deskripsi": "Udang air tawar besar dari Lembah Baliem yang capitnya mirip kepiting, karena itu dijuluki \"udang selingkuh\".",
+      "durasi_menit": 30,
+      "porsi": 2,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "sejuk",
+        "hujan"
+      ],
+      "bahan": [
+        "500 g udang selingkuh (lobster air tawar)",
+        "3 siung bawang putih, cincang",
+        "Saus: saus tiram, kecap, saus sambal",
+        "Mentega untuk menumis",
+        "Daun bawang dan jeruk nipis"
+      ],
+      "langkah": [
+        "Bersihkan udang, belah punggungnya.",
+        "Tumis bawang putih dengan mentega.",
+        "Masukkan udang dan saus, masak hingga merah.",
+        "Taburi daun bawang, sajikan dengan jeruk nipis."
+      ],
+      "harga": [
+        80000,
+        2000,
+        8000,
+        4000,
+        3000
+      ],
+      "wiki": "Lobster air tawar",
+      "kota_asal": "Wamena",
+      "lat": -4.0948,
+      "lon": 138.9479
+    },
+    {
+      "id": 91,
+      "nama": "Papeda Bungkus",
+      "kategori": "Makanan Utama",
+      "asal": "Sorong",
+      "provinsi": "Papua Barat Daya",
+      "deskripsi": "Papeda yang dibungkus daun pisang sehingga mudah dibawa, dinikmati dengan ikan kuah kuning atau ikan bakar di Sorong.",
+      "durasi_menit": 30,
+      "porsi": 4,
+      "tingkat": "Sedang",
+      "populer": false,
+      "cuaca": [
+        "hujan"
+      ],
+      "bahan": [
+        "250 g tepung sagu",
+        "Air mendidih secukupnya",
+        "Daun pisang",
+        "Ikan kuah kuning atau ikan bakar",
+        "Sambal dan jeruk nipis"
+      ],
+      "langkah": [
+        "Buat papeda: siram sagu dengan air mendidih sambil diaduk hingga bening.",
+        "Ambil papeda, letakkan di daun pisang.",
+        "Bungkus rapat selagi hangat.",
+        "Sajikan dengan lauk ikan."
+      ],
+      "harga": [
+        6000,
+        0,
+        3000,
+        30000,
+        4000
+      ],
+      "wiki": "Papeda",
+      "kota_asal": "Sorong",
+      "lat": -0.8762,
+      "lon": 131.2558
+    },
+    {
+      "id": 92,
+      "nama": "Ikan Kuah Asam Nabire",
+      "kategori": "Sup & Soto",
+      "asal": "Nabire",
+      "provinsi": "Papua Tengah",
+      "deskripsi": "Sup ikan laut berkuah bening asam segar dari belimbing wuluh dan tomat, cocok dimakan dengan papeda atau nasi.",
+      "durasi_menit": 40,
+      "porsi": 4,
+      "tingkat": "Mudah",
+      "populer": false,
+      "cuaca": [
+        "hujan",
+        "panas"
+      ],
+      "bahan": [
+        "500 g ikan bubara atau kakap",
+        "5 buah belimbing wuluh, iris",
+        "2 buah tomat",
+        "Bawang merah, cabai rawit, kunyit, serai",
+        "Kemangi dan garam"
+      ],
+      "langkah": [
+        "Rebus air dengan bumbu iris dan serai.",
+        "Masukkan belimbing wuluh dan tomat.",
+        "Masukkan ikan, masak hingga matang.",
+        "Tambahkan kemangi dan garam."
+      ],
+      "harga": [
+        40000,
+        3000,
+        3000,
+        6000,
+        2000
+      ],
+      "wiki": "Kuah asam",
+      "kota_asal": "Nabire",
+      "lat": -3.3667,
+      "lon": 135.4833
+    }
+  ]
+}
