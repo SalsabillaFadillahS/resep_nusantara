@@ -69,9 +69,7 @@ class LokasiService {
         final kota = (data['city'] as String?)?.trim() ?? '';
         final daerah = (data['locality'] as String?)?.trim() ?? '';
         nama = kota.isNotEmpty ? kota : (daerah.isNotEmpty ? daerah : nama);
-        provinsi = normalisasiProvinsi(
-          data['principalSubdivision'] as String? ?? '',
-        );
+        provinsi = provinsiDariGeocoding(data);
       }
     } catch (_) {
       // Nama tempat gagal didapat: cuaca tetap bisa dipakai lewat koordinat.

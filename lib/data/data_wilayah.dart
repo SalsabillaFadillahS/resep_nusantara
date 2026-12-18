@@ -220,3 +220,25 @@ String normalisasiProvinsi(String mentah) {
   if (kecil.startsWith('provinsi ')) teks = teks.substring(9);
   return teks;
 }
+
+/// Mengambil nama provinsi dari jawaban BigDataCloud.
+/// Untuk Pulau Jawa, `principalSubdivision` berisi nama pulau ("Jawa"),
+/// bukan provinsi. Jika begitu, provinsi dicari di daftar wilayah
+/// administratif (misalnya "Jawa Timur" untuk Malang).
+String provinsiDariGeocoding(Map<String, dynamic> data) {
+  final utama = normalisasiProvinsi(
+    data['principalSubdivision'] as String? ?? '',
+  );
+  if (_pulauProvinsi.containsKey(utama)) return utama;
+
+  final info = data['localityInfo'];
+  final wilayah = info is Map ? info['administrative'] : null;
+  if (wilayah is List) {
+    for (final w in wilayah) {
+      if (w is! Map) continue;
+      final nama = normalisasiProvinsi(w['name'] as String? ?? '');
+      if (_pulauProvinsi.containsKey(nama)) return nama;
+    }
+  }
+  return utama;
+}
